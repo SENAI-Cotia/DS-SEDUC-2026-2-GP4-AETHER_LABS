@@ -228,7 +228,7 @@ main{
 .quantum{
     width: 350px;
     height: 500px;
-    border: 2px solid #fff;
+    border: 3px solid #204493;
     color: white;
     border-radius: 10px;
     display: flex;
@@ -242,7 +242,7 @@ main{
 .spark{
     width: 350px;
     height: 500px;
-    border: 2px solid #fff;
+    border: 3px solid #204493;
     color: white;
     border-radius: 10px;
     display: flex;
