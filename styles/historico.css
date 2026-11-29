@@ -218,7 +218,7 @@ main{
 .dados{
     display: flex;
     width: 90%;
-    height: 60vh;
+    height: 90%;
     border-radius: 10px;
     border: 2px solid #FFC107;
     justify-content: space-around;
