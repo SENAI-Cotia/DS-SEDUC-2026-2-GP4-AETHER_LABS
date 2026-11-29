@@ -77,8 +77,15 @@ summary:hover{
 .icones {
     display: flex;
     gap: 25px;
-    filter: invert(1);
     margin-right: 50px;
+}
+
+.icones img:not(.perfil-icone) {
+    filter: invert(1);
+}
+
+.icones .perfil-icone {
+    filter: brightness(0) saturate(100%) invert(76%) sepia(91%) saturate(1200%) hue-rotate(359deg) brightness(102%) contrast(105%);
 }
 
 .user{
@@ -196,17 +203,16 @@ main{
 }
 
 .informacoes{
-    width: 900px;
+    width: 1000px;
     height: 700px;
     background-color: #141414;
     border: 1px solid #333;
     border-radius: 5px;
-    margin-right: 150px;
+    margin-right: 100px;
     display: flex;
     justify-content: center;
     align-items: center;
     border-radius: 10px;
-    
 }
 
 .pai h2{
@@ -223,7 +229,6 @@ main{
     border-radius: 10px;
     display: flex;
     flex-direction: column;
-    
 }
 
 main .user{
@@ -253,6 +258,7 @@ main .nome_user{
     margin: 0 auto;
     flex-wrap: wrap;
     justify-content: space-around;
+    align-content: center;
 }
 
 .box{
@@ -274,6 +280,7 @@ main .nome_user{
     padding-left: 10px;
     color: white;
     font-size: 14px;
+    margin-bottom: 50px;
 }
 
 
@@ -289,7 +296,7 @@ main .nome_user{
 .sair img{
     position: absolute;
     height: 50px;
-    right: 320px;
+    right: 280px;
     top: 380px;
     cursor: pointer;
 }
