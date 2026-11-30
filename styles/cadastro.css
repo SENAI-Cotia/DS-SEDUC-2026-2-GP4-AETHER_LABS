@@ -6,15 +6,14 @@
 
 body{
     background-color: black;
-    
 }
 
 .pai{
     background-color: black;
-   display: flex;
-   justify-content: center;
-   align-items: center;
-   height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
 }
 .filho{
     border: 2px solid transparent;
@@ -28,18 +27,16 @@ body{
 }
 .neto{
     border: 0.5px solid #FFC107;
-     width: 80%;
-    height:75vh;
+    width: 80%;
+    height: 75vh;
     border-radius: 8px;
-    
-    
 }
 .neto img {
-    margin-top: 30px;
+    margin-top: 20px;
 }
 
 .textos {
-    margin-top: 20px;
+    margin-top: 15px;
     text-align: center;
 }
 .textos h1 {
@@ -57,10 +54,14 @@ h2{
     align-items: center;
 }
 #conta {
-  display: block;
-  width: 350px; 
-  margin: 0 auto;
-  text-align: left;
+    display: block;
+    width: 55%;
+    margin: 8px auto 0;
+    text-align: left;
+    font-family: 'poopins', sans-serif;
+    font-size: 12px;
+    color: #448AFF;
+    text-decoration: none;
 }
 #id_nascimento {
     color: #20202062;
@@ -72,14 +73,12 @@ h3{
     display: flex;
     justify-content: center;
     align-items: center;
-    
 }
 img{
     height: 65px;
     width: 60px;
     margin: 0 auto;
     display: block;
-    
 }
 .google{
     font-family: 'poopins', sans-serif;
@@ -95,7 +94,6 @@ img{
     margin: 0 auto;
     border-radius: 15px;
     margin-top: 10%;
-
 }
 .google-logo{
     height: 25px;
@@ -113,7 +111,6 @@ img{
     background-color: white;
     width: 180px;   
     height: 1px;
-    
     margin-top: 4%;
     margin-left: 10px;
 }
@@ -133,51 +130,38 @@ p{
 }
 
 .campos{
-    width: 100;
+    width: 100%;
     display: flex;
     flex-direction: column;
     gap: 20px;
     align-items: center;
-    margin-top: 5%;
-    
+    margin-top: 4%;
 }
 .campos input{
     font-family: 'poopins', sans-serif;
     height: 35px;
-    width: 55%;
+    width: 65%;
     border-radius: 10px;
     border: 1px solid black;
     padding-left: 10px;
     color: #202020;
+    box-sizing: border-box;
 }
 
 .campos ::placeholder{
     color:#20202062
 }
 
-.lembrar{
 
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    width: 70%;
-    margin: 10px auto;
-    margin-top: 30px;
-    
-}
-.opcoes{
-     display: flex;
-    align-items: center;
-    gap: 5px;
-}
+
 .opcoes p{
-     font-family: 'poopins', sans-serif;
+    font-family: 'poopins', sans-serif;
     margin-top: 0px;
     font-size: 15px;
     color: #D4AF37;
 }
 .lembrar a{
-     font-family: 'poopins', sans-serif;
+    font-family: 'poopins', sans-serif;
     text-decoration: none;
     font-size: 15px;
     color: #D4AF37;
@@ -188,26 +172,23 @@ p{
 .termos{
     font-family: 'poopins', sans-serif;
     text-align: center;
-     margin-top: 50px;
+    margin-top: 20px;
     font-size: 12px;
 }
 .termos strong{
-   
     color: #417BD5;
 }
 
 .entrar{
     font-family: 'poopins', sans-serif;
-    width: 100;
+    width: 100%;
     display: flex;
     flex-direction: column;
     gap: 20px;
     align-items: center;
-    margin-top: 10%;
+    margin-top: 4%;
     justify-content: center;
-    align-items: center;
     text-align: center;
-
 }
 .entrar a{
     background-color: #D4AF37;
@@ -215,34 +196,24 @@ p{
     height: 5vh;
     width: 50%;
     border-radius: 20px;
-
     display: flex;
     justify-content: center;
     align-items: center;
     text-align: center;
     color: black;
-    font-weight:bold;
+    font-weight: bold;
 }
 .entrar a:hover{
     background-color: #e4e4e4;
 }
-#conta {
-    margin-top: 5px;
-    font-family: 'poopins', sans-serif;
-    font-size: 12px;
-    color: #448AFF;
-   
-    text-decoration: none;
-}
+
 input[type="date"]::-webkit-calendar-picker-indicator {
-  margin-right: 12px; 
-  cursor: pointer;
+    margin-right: 12px; 
+    cursor: pointer;
 }
 
 input[type="number"]::-webkit-outer-spin-button,
 input[type="number"]::-webkit-inner-spin-button {
-  -webkit-appearance: none;
-  margin: 0;
+    -webkit-appearance: none;
+    margin: 0;
 }
-
-
