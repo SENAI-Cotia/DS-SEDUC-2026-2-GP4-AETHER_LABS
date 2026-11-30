@@ -89,6 +89,49 @@ body{
 
 
 /* Corpo Projeto */
+main{
+    padding: 75px 20px 75px 20px;
+}
+main .titulo{
+    text-align: center;
+    font-size: 75px;
+    
+}
+main .content{
+    display: flex;
+}
+main section{
+    flex: 1;
+}
+main table{
+    width: 100%;
+}
+main thead{
+    
+}
+main thead > tr{
+    text-align: left;
+    border-bottom: 3ps solid #FFC107;
+}
+main thead > th{
+    
+}
+main tbody{
 
+}
+main tbody > tr{
+    text-align: center;
+}
+main tbody > td{
+    
+}
+aside{
+    background-color: black;
+    color: white;
+    border-radius: 20px;
+    min-width: 21vw;
+    height: 400px;
+    padding: 20px;
+}
 
 /* Parte do corpo do projeto */
