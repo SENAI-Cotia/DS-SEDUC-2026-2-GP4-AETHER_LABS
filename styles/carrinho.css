@@ -1,12 +1,14 @@
 *{margin: 0%;padding: 0%;box-sizing: border-box;}
 
-body{
-    background: linear-gradient(to bottom left, #010211,#030218,#0e0d20);
-    overflow-x: hidden;
-    overflow-y: hidden;
-}
+
+
+
 
 /* NavBar do dufi */
+*{
+    margin: 0;
+    padding: 0;
+}
 #inicio {
     font-size: 20px;
     color: #FFC107;
@@ -14,7 +16,7 @@ body{
 .navbar {
     min-width: 100vh;
     padding: 10px;
-    background: linear-gradient(to bottom left, #000002,#02010c,#07060f);
+    background-color: rgb(0, 0, 0);
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -77,117 +79,177 @@ summary:hover{
 }
 /* NavBar do dufi */
 
+
+
+
+/* Partes do Body */
+body{
+    overflow-x: hidden;
+    overflow-y: hidden;
+}
+/* Partes do Body */
+
+
+
 main{
-    display: flex;
-    transition: all 0.5s;
+    padding: 60px 40px 75px 40px;
 }
-main .lista-pedidos{
-    background-color: rgb(6, 7, 12);
-    width: 60vw;
-    height: 30vw;
-    padding: 50px 30px 30px 50px;
-    margin: 130px 20px 23vh 80px;
-    border-radius: 13px;
-    box-sizing: border-box;
-    overflow-y: auto;
-}
-main .lista-pedidos section{
-    background: radial-gradient(circle at center, #131220,#131220,#0e0d20);
-    border: 4px solid #041d4b;
-    width: 90%;
-    height: 100px;
-    margin: 20px;
-    padding: 10px;
-    border-radius: 13px;
-}
-
-section input{
-    display: none;
-}
-section input + label:before{
-    content: "";
-    display: inline-block;
-    width: 18px;
-    height: 18px;
-    border-radius: 50%;
-    border: 2px solid #041d4b;
-    margin: 10px;
-}
-section img{
-    display: inline-block;
-    margin: 2px;
-    width: 80px;
-    height: 80px;
-    border-radius: 3px;
-}
-
-main .menu{
-    background: linear-gradient(to bottom right, #131220,#131220,#0e0d20);
-    border-radius: 7px;
-    color: white;
+main .titulo{
     text-align: center;
-    width: 20vw;
-    height: 450px;
-    margin: 150px 10px 10px 100px;
+    font-size: 75px;
+    margin-bottom: 80px;
 }
-main .menu h1{
-    margin: 10px 0% 30px 0%;
-    font-size: 40px;
-    font-weight: bold;
+
+
+
+/* Para a tabela */
+main .content{
+    display: flex;
 }
-main .menu p{
-    margin: 10px;
+main section{
+    flex: 1;
+}
+main table{
+    width: 100%;
+    border-collapse: collapse;
+}
+main thead{
+    border-bottom: 2px solid rgba(151, 151, 151, 0.473);
+}
+main thead > tr{
+    text-align: left;
+    border-bottom: 3ps solid #FFC107;
+}
+main tbody{
+    border-bottom: 2px solid rgb(0, 0, 0);
+}
+main tbody > tr{
+    text-align: center;
+    border-bottom: 2px solid rgba(151, 151, 151, 0.473);
+}
+main td{
+    padding: 20px 0px 20px 0px;
+}
+main .content-produto{
+    display: flex;
+    align-items: center;
+    gap: 13px;
+}
+main .content-produto > img{
+    border-radius: 10px;
+}
+main .text-produto{
+    text-align: left;
+    font-size: 14px;
+    width: 320px;
+}
+main .nome{
+    font-size: 25px;
+}
+main .categoria{
+    font-size: 15px;
+}
+main tbody td:nth-child(1){
+    text-align: left;
+    padding: 20px;
+}
+main th{
+    padding: 0px 0px 20px 40px;
+}
+/* Para a tabela */
+
+
+/* Para os botoes de subtrair adicionar e remover*/
+main .content-button{
+    background-color: rgba(148, 151, 153, 0.87);
+    border-radius: 50px;
+    display: inline-flex;
+    text-align: center;
+    justify-content: center;
+}
+main .button-menos{
+    background-color: rgba(255, 255, 255, 0);
+    border-right: 2px solid black;
+    border: none;
+    width: 27px;
+    height: 23px;
+}
+main span{
+    margin-top: 3px;
+}
+main .button-menos:hover{
+    background-color: rgb(59, 56, 56);
+    border-right: 5px solid rgb(158, 160, 161);
+    border-radius: 10px 0px 0px 10px;
+}
+main .button-mais{
+    background-color: rgba(255, 255, 255, 0);
+    border-left: 2px solid black;
+    border: none;
+    width: 27px;
+    height: 23px;
+}
+main .button-mais:hover{
+    background-color: rgb(59, 56, 56);
+    border-left: 5px solid rgb(158, 160, 161);
+    border-radius: 0px 10px 10px 0px;
+}
+main .button-remover{
+    background-color: rgba(148, 151, 153, 0.87);
+    border-radius: 50%;
+    border: none;
+    width: 25px;
+    height: 25px; 
+}
+main .button-remover:hover{
+    background-color: rgb(59, 56, 56);
+    border-radius: 50%;
+}
+/* Para os botoes de subtrair adicionar e remover00 */
+
+
+aside{
+    background-color: black;
+    color: white;
+    border-radius: 20px;
+    min-width: 21vw;
+    height: 400px;
+    padding: 20px;
+    margin-left: 50px;
+}
+aside h5{
+    margin: 7px 0px 7px 15px;
+}
+aside h1{
+    margin-left: 5px;
+}
+aside .container-resumo{
+    margin: 35% 20px 10px 20px;
+    display: flex;
+    gap: 65%;
+}
+aside .coisa1{
+    font-size: 13px;
+}
+aside .coisa2{
+    font-size: 13px;
+}
+aside h3{
+    margin-top: 10px;
+    text-align: right;
+    color: rgb(248, 235, 119);
     font-size: 20px;
 }
-main .menu .finalizar{
-    background: rgb(125, 197, 84);
-    border-radius: 7px;
+aside hr{
+    border-radius: 5px;
+    border: 1.3px solid rgb(150, 150, 150);
+}
+aside .finalizar{
+    box-shadow: 0px 2px 7px 3px rgb(163, 131, 24);
+    background-color: #FFC107;
+    border-radius: 10px;
     border: none;
-    color: #edfce1;
-    font-weight: bold;
-    font-size: 15px;
-    box-shadow: 0px 0px 7px 3px rgba(112, 175, 75, 0.877);
-    padding: 10px 20px;
-    text-align: center;
-    margin: 4px 2px;
-    cursor: pointer;
-    transition: all 0.3s;
-}
-main .menu .finalizar:hover{
-    background: rgb(80, 151, 39);
-    border-radius: 7px;
-    border: none;
-    color: #edfce1;
-    font-weight: bold;
-    font-size: 16px;
-    box-shadow: 0px 0px 7px 3px rgba(125, 173, 97, 0.877);
-    padding: 10px 20px;
-    text-align: center;
-    margin: 4px 2px;
-    cursor: pointer;
-}
-main .menu .remover{
-    background: rgb(0, 0, 0);
-    border-radius: 7px;
-    border: 2px solid red;
-    color: red;
-    font-weight: bold;
-    font-size: 15px;
-    padding: 10px 20px;
-    text-align: center;
-    margin: 4px 2px;
-    cursor: pointer;
-    transition: all 0.3s;
-}
-main .menu .remover:hover{
-    background: red;
-    border-radius: 7px;
-    box-shadow: 0px 0px 7px 3px rgba(189, 60, 55, 0.877);
-    color: black;
-    font-weight: bold;
-    font-size: 16px;
-    padding: 10px 20px;
-    text-align: center;
-    margin: 4px 2px;
-    cursor: pointer;
+    width: 90%;
+    height: 35px;
+    margin: 10px 20px 0px 20px;
 }
