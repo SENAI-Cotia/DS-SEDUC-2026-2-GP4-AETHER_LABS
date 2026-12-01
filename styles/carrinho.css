@@ -124,23 +124,30 @@ main tbody > tr{
     border-bottom: 2px solid rgba(151, 151, 151, 0.473);
 }
 main td{
-    padding: 20px 0px 20px 30px;
+    padding: 20px 0px 20px 0px;
 }
-main .content-img_text{
-    display: block;
+main .content-produto{
+    display: flex;
+    align-items: center;
+    gap: 13px;
 }
-main .textos-img{
-    display: inline-block;
+main .content-produto > img{
+    border-radius: 10px;
+}
+main .text-produto{
     text-align: left;
     font-size: 14px;
     width: 320px;
 }
-main img{
-    width: 100px;
-    height: 100px;
+main .nome{
+    font-size: 25px;
+}
+main .categoria{
+    font-size: 15px;
 }
 main tbody td:nth-child(1){
     text-align: left;
+    padding: 20px;
 }
 main th{
     padding: 0px 0px 20px 40px;
@@ -152,23 +159,27 @@ main th{
 main .content-button{
     background-color: rgba(148, 151, 153, 0.87);
     border-radius: 9px;
-    width: 60px;
+    display: inline-flex;
 }
 main .button-menos{
     background-color: rgba(255, 255, 255, 0);
     border-right: 2px solid black;
     border: none;
+    width: 20px;
 }
 main .button-mais{
     background-color: rgba(255, 255, 255, 0);
     border-left: 2px solid black;
     border: none;
+    width: 20px;
 }
 main .button-remover{
     background-color: rgba(148, 151, 153, 0.87);
     border-radius: 50%;
     border: none;
-    width: 17px;
+    width: 25px;
+    height: 25px;
+    
 }
 /* Para os botoes de subtrair adicionar e remover00 */
 
@@ -181,4 +192,40 @@ aside{
     height: 400px;
     padding: 20px;
     margin-left: 50px;
+}
+aside h5{
+    margin: 7px 0px 7px 15px;
+}
+aside h1{
+    margin-left: 5px;
+}
+aside .container-resumo{
+    margin: 35% 20px 10px 20px;
+    display: flex;
+    gap: 65%;
+}
+aside .coisa1{
+    font-size: 13px;
+}
+aside .coisa2{
+    font-size: 13px;
+}
+aside h3{
+    margin-top: 10px;
+    text-align: right;
+    color: rgb(248, 235, 119);
+    font-size: 20px;
+}
+aside hr{
+    border-radius: 5px;
+    border: 1.3px solid rgb(150, 150, 150);
+}
+aside .finalizar{
+    box-shadow: 0px 2px 7px 3px rgb(163, 131, 24);
+    background-color: #FFC107;
+    border-radius: 10px;
+    border: none;
+    width: 90%;
+    height: 35px;
+    margin: 10px 20px 0px 20px;
 }
