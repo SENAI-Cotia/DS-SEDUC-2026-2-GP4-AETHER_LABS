@@ -78,7 +78,6 @@ summary:hover{
 
 
 
-
 /* Partes do Body */
 body{
     overflow-x: hidden;
@@ -88,15 +87,18 @@ body{
 
 
 
-/* Corpo Projeto */
 main{
-    padding: 75px 20px 75px 20px;
+    padding: 60px 40px 75px 40px;
 }
 main .titulo{
     text-align: center;
     font-size: 75px;
-    
+    margin-bottom: 80px;
 }
+
+
+
+/* Para a tabela */
 main .content{
     display: flex;
 }
@@ -105,26 +107,72 @@ main section{
 }
 main table{
     width: 100%;
+    border-collapse: collapse;
 }
 main thead{
-    
+    border-bottom: 2px solid rgba(151, 151, 151, 0.473);
 }
 main thead > tr{
     text-align: left;
     border-bottom: 3ps solid #FFC107;
 }
-main thead > th{
-    
-}
 main tbody{
-
+    border-bottom: 2px solid rgb(0, 0, 0);
 }
 main tbody > tr{
     text-align: center;
+    border-bottom: 2px solid rgba(151, 151, 151, 0.473);
 }
-main tbody > td{
-    
+main td{
+    padding: 20px 0px 20px 30px;
 }
+main .content-img_text{
+    display: block;
+}
+main .textos-img{
+    display: inline-block;
+    text-align: left;
+    font-size: 14px;
+    width: 320px;
+}
+main img{
+    width: 100px;
+    height: 100px;
+}
+main tbody td:nth-child(1){
+    text-align: left;
+}
+main th{
+    padding: 0px 0px 20px 40px;
+}
+/* Para a tabela */
+
+
+/* Para os botoes de subtrair adicionar e remover*/
+main .content-button{
+    background-color: rgba(148, 151, 153, 0.87);
+    border-radius: 9px;
+    width: 60px;
+}
+main .button-menos{
+    background-color: rgba(255, 255, 255, 0);
+    border-right: 2px solid black;
+    border: none;
+}
+main .button-mais{
+    background-color: rgba(255, 255, 255, 0);
+    border-left: 2px solid black;
+    border: none;
+}
+main .button-remover{
+    background-color: rgba(148, 151, 153, 0.87);
+    border-radius: 50%;
+    border: none;
+    width: 17px;
+}
+/* Para os botoes de subtrair adicionar e remover00 */
+
+
 aside{
     background-color: black;
     color: white;
@@ -132,6 +180,5 @@ aside{
     min-width: 21vw;
     height: 400px;
     padding: 20px;
+    margin-left: 50px;
 }
-
-/* Parte do corpo do projeto */
