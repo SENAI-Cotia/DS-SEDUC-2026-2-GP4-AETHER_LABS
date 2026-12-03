@@ -82,55 +82,13 @@
                             <td>R$ 0,20</td>
                             <td>
                                 <div class="content-button">
-                                    <button class="button-menos">-</button>
+                                    <button class="button-menos" onclick="subtrair">-</button>
                                         <span>2</span>
-                                    <button class="button-mais">+</button>
+                                    <button class="button-mais" onclick="adicionar">+</button>
                                 </div>
                             </td>
                             <td>R$ 0,40</td>
-                            <td><button class="button-remover">x</button></td>
-                        </tr>
-                        <tr>
-                            <td>
-                                <div class="content-produto">
-                                    <img src="/imagens/carrinho/produto2.png" style="width: 100px; height: 100px;">
-                                    <div class="text-produto">
-                                        <div class="nome">Computador do Paraguai</div>
-                                        <div class="categoria">Feito na china</div>
-                                    </div>
-                                </div>
-                            </td>
-                            <td>R$ 0,20</td>
-                            <td>
-                                <div class="content-button">
-                                    <button class="button-menos">-</button>
-                                        <span>2</span>
-                                    <button class="button-mais">+</button>
-                                </div>
-                            </td>
-                            <td>R$ 0,40</td>
-                            <td><button class="button-remover">x</button></td>
-                        </tr>
-                        <tr>
-                            <td>
-                                <div class="content-produto">
-                                    <img src="/imagens/carrinho/produto2.png" style="width: 100px; height: 100px;">
-                                    <div class="text-produto">
-                                        <div class="nome">Computador do Paraguai</div>
-                                        <div class="categoria">Feito na china</div>
-                                    </div>
-                                </div>
-                            </td>
-                            <td>R$ 0,20</td>
-                            <td>
-                                <div class="content-button">
-                                    <button class="button-menos">-</button>
-                                        <span>2</span>
-                                    <button class="button-mais">+</button>
-                                </div>
-                            </td>
-                            <td>R$ 0,40</td>
-                            <td><button class="button-remover">x</button></td>
+                            <td><button class="button-remover" onclick="remover">x</button></td>
                         </tr>
                     </tbody>
                     <!-- Não esquecer o conteudo dentro dessa tabela -->
@@ -159,7 +117,7 @@
 
                 <h3>Total: 0,30</h3>
 
-                <button class="finalizar">Finalizar pedido</button>
+                <button class="finalizar" onclick="finalizar-ped">Finalizar pedido</button>
             </aside>
             
         </div>
@@ -169,4 +127,7 @@
 
         
 </body>
+    <script src="/pages/carrinho.html">
+
+    </script>
 </html>
