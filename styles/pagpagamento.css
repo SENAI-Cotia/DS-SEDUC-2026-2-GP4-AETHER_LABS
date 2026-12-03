@@ -165,19 +165,30 @@ h2{
     border-radius:6px;
     padding:20px;
     margin-bottom:20px;
+    
 }
 
 
-.num{
-    background:#d9b43c;
-    color:#000;
-    border-radius:50%;
-    padding:4px 10px;
-    margin-right:8px;
+#num{
+     width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    background-color: #c8a428;
+    color: #ffffff;
+    font-size: 18px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 15px;
+    margin-top: 10px;
+    
+    
 }
-.seguro{color:#0a84ff;
+.seguro{
+    color:#0a84ff;
     font-size:12px;
     float:right;
+    
 }
 
 .opcoes{
@@ -257,6 +268,7 @@ h2{
     color:#888;
 }
 
+
 .lista{
     list-style:none;
     padding:0;
@@ -308,6 +320,12 @@ hr{border:0;
     font-size:14px;
     margin-top:20px;
     cursor:pointer
+}
+
+.qr img{
+    object-fit:cover;
+    height:100%;
+    width:100%;
 }
 
 @media (max-width:800px){
