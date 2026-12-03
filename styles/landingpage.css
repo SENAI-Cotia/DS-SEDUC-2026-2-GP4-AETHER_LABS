@@ -5,16 +5,21 @@
     margin: 0;
     padding: 0;
 }
-body {
- 
-  background-image: url(/imagens/Gemini_Generated_Image_mehmqrmehmqrmehm.jpg);
-  background-size: cover;
-
-  background-position: center;
-  background-repeat: no-repeat;
-  background-attachment: local;
+html {
+  min-height: 100%;
 }
 
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-image: url(/imagens/Gemini_Generated_Image_mehmqrmehmqrmehm.jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+
+  overflow: hidden;
+}
 
 
 #inicio {
@@ -22,6 +27,10 @@ body {
     color: #FFC107;
 }
 .navbar {
+    position: sticky;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
     min-width: 100vh;
     padding: 10px;
     background-color: rgb(0, 0, 0);
@@ -77,13 +86,28 @@ details {
 }
 summary:hover{
     color: #FFC107;
+
 }
 
 .icones {
     display: flex;
+    align-items: center;
     gap: 25px;
-    filter: invert(1);
     margin-right: 50px;
+}
+
+.icones a {
+    display: flex;
+}
+
+.icones img {
+    filter: brightness(0) invert(1); /* branco */
+  
+}
+
+.icones a:hover img {
+    filter: brightness(0) invert(65%) sepia(100%) saturate(436%) brightness(96%) contrast(101%); /* #f5b800 */
+    transition: 0.2s
 }
 /*textos da landin page*/
 p{
@@ -127,9 +151,21 @@ button{
 
     background-color:#f5b800;
     border: none;
+    
+}
+button a {
+    text-decoration: none;
+    color: black;
+    cursor: pointer;
 }
 #desc {
     color: #ffffff;
     font-family: 'Poppins' , sans-serif;
     font-weight: 200;
+}
+button:hover {
+    
+    background-color: #c7c7c7;
+    transition: 0.4
+    
 }
