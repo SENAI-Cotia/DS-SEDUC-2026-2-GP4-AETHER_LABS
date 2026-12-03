@@ -85,7 +85,7 @@ summary:hover{
 /* Partes do Body */
 body{
     overflow-x: hidden;
-    overflow-y: hidden;
+    overflow-y: auto;
 }
 /* Partes do Body */
 
@@ -209,7 +209,7 @@ main .button-remover:hover{
 
 
 aside{
-    background-color: black;
+    background-color: rgb(22, 20, 20);
     color: white;
     border-radius: 20px;
     min-width: 21vw;
@@ -224,15 +224,25 @@ aside h1{
     margin-left: 5px;
 }
 aside .container-resumo{
-    margin: 35% 20px 10px 20px;
+    margin: 15% 20px 10px 20px;
     display: flex;
     gap: 65%;
 }
 aside .coisa1{
     font-size: 13px;
+    color: rgba(255, 255, 255, 0.644);
 }
 aside .coisa2{
     font-size: 13px;
+    color: rgb(255, 255, 255);
+}
+aside .coisa1 > h4{
+    margin-bottom: 3.5px;
+    font-size: 14px;
+}
+aside .coisa2 > h4{
+    margin-bottom: 3.5px;
+    font-size: 15px;
 }
 aside h3{
     margin-top: 10px;

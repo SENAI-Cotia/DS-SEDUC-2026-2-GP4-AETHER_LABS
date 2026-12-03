@@ -6,16 +6,18 @@
 }
 
 body{
-    background-color: black;
-    font-family: "Poppins", sans-serif;
-    
+    background-color: black;  
+    overflow: hidden;
 }
 
 #inicio {
     font-size: 20px;
-    color: #ffffff;
 }
 .navbar {
+    position: sticky;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
     min-width: 100vh;
     padding: 10px;
     background-color: rgb(0, 0, 0);
@@ -42,7 +44,6 @@ body{
     color: rgb(255, 255, 255);
     cursor: pointer;
 }
-
 
 
 details {
@@ -72,16 +73,36 @@ details {
 }
 summary:hover{
     color: #FFC107;
-}   
+
+}
 
 .icones {
     display: flex;
+    align-items: center;
     gap: 25px;
-    filter: invert(1);
     margin-right: 50px;
 }
 
+.icones a {
+    display: flex;
+}
+
+.icones img {
+    filter: brightness(0) invert(1); /* branco */
+  
+}
+
+.icones a:hover img {
+    filter: brightness(0) invert(65%) sepia(100%) saturate(436%) brightness(96%) contrast(101%); /* #f5b800 */
+    transition: 0.2s
+}
+
+.icones .perfil-icone{
+    filter: brightness(0) invert(65%) sepia(100%) saturate(436%) brightness(96%) contrast(101%);
+}
+
 .user{
+    font-family: "Poppins", sans-serif;
     padding: 10px;
     color: white;
     display: flex;
@@ -150,7 +171,7 @@ figure img{
 }
 
 main{
-  
+    font-family: "Poppins", sans-serif;
     width: 90%;
     height: 600px;
     display: flex;
@@ -289,9 +310,9 @@ button{
     width: 70%;
     margin: 0 auto;
     height: 35px;
-    background-color: #FFC107;
+    background-color: #000;
     border-radius: 10px;
-    border: 1px solid #204493;
+    border: 1px solid #FFC107;
     color: white;
     font-weight: bold;
     font-size: 15px;
