@@ -193,7 +193,7 @@ display: block;
 .richard p{
     color: rgba(255, 255, 255, 0.534);
     margin-left: 20px;
-    font-size: 25px;
+     font-size: clamp(14px, 1.3vw, 22px);
 }
 
 #ano2 h1{
