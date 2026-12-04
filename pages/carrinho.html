@@ -176,6 +176,52 @@
                 </td>
               </tr>
             </tbody>
+            <tbody>
+              <tr id="linha3">
+                <td>
+                  <div class="content-produto">
+                    <img
+                      src="/imagens/carrinho/produto2.png"
+                      style="width: 100px; height: 100px"
+                    />
+                    <div class="text-produto">
+                      <div class="nome">Computador do Paraguai</div>
+                      <div class="categoria">Feito na china</div>
+                    </div>
+                  </div>
+                </td>
+                <td>
+                  <div class="preco-padrao">
+                    <span id="preco3">0,20</span>
+                  </div>
+                </td>
+                <td>
+                  <div class="content-button">
+                    <button
+                      class="button-menos"
+                      onclick="subtrair('preco3', 'quantidade3', 'total3')"
+                    >
+                      -
+                    </button>
+                    <span id="quantidade3">1</span>
+                    <button
+                      class="button-mais"
+                      onclick="adicionar('preco3', 'quantidade3', 'total3')"
+                    >
+                      +
+                    </button>
+                  </div>
+                </td>
+                <td>
+                  <span id="total3">R$ 0,20</span>
+                </td>
+                <td>
+                  <button class="button-remover" onclick="remover('linha3')">
+                    X
+                  </button>
+                </td>
+              </tr>
+            </tbody>
             <!-- Não esquecer o conteudo dentro dessa tabela -->
           </table>
         </section>
@@ -250,9 +296,10 @@
         let subtotal = document.getElementById("subtotal")
         let total1 = Number(document.getElementById("total1").textContent.replace("R$", "").replace(",", "."))
         let total2 = Number(document.getElementById("total2").textContent.replace("R$", "").replace(",", "."))
-        let subvalor = total1 + total2    
+        let total3 = Number(document.getElementById("total3").textContent.replace("R$", "").replace(",", "."))
+        let subvalor = total1 + total2 + total3    
         subtotal.innerText = `R$${(subvalor).toFixed(2)}`
-        totalfinal.innerText = `R$${(subvalor - (subvalor * 0.15)).toFixed(2)}` 
+        totalfinal.innerText = `Total:${(subvalor - (subvalor * 0.15)).toFixed(2)}` 
     }
     // botoes adicionar, subtrair e remover
   </script>
