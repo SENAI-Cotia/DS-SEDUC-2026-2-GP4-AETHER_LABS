@@ -85,7 +85,7 @@ summary:hover{
 /* Partes do Body */
 body{
     overflow-x: hidden;
-    overflow-y: hidden;
+    overflow-y: auto;
 }
 /* Partes do Body */
 

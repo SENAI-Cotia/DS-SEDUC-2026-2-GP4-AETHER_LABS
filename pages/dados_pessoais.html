@@ -1,15 +1,63 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-br">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="../styles/dados_pessoais.css">
+    <link rel="shortcut icon" href="../imagens/logoSimples.png" type="image/png">
     <title>Aether Labs</title>
 </head>
 <body>
 
     <nav>
-        <p>navegação</p>
+        <div class="navbar">
+            <div class="navlinks">
+                <img src="/imagens/logoSimples.png" alt="" width="69px" height="77px">
+                <a href="landingpage.html" id="inicio">Inicio</a>
+                
+                <details name="menu-navbar">
+                    <summary id="sobre-nos">Sobre nós</summary>
+                        <div class="dropdown-menu">
+                            <a href="contatos.html">Contatos</a>
+                            <a href="sobre.html">Sobre Nós</a>
+                            <a href="historia.html">História</a>
+                        </div>
+                </details>
+
+                <details  name="menu-navbar">
+                    <summary>Produtos</summary>
+                        <div class="dropdown-menu">
+                            <a href="produtos.html">Catalogo</a>
+                            <a href="cd produtos.html">Cuidados</a>
+                        </div>
+                </details>
+
+                <details  name="menu-navbar">
+                    <summary>Aquisições</summary>
+                        <div class="dropdown-menu">
+                            <a href="pedido.html">Pedidos</a>
+                            <a href="entregadopedido.html">Acompanhe Sua entrega</a>
+                            <a href="pagamentos.html">Pagamentos</a>
+                        </div>
+                </details>
+            </div>
+
+       
+            <div class="icones">
+                <a href="dados_pessoais.html" aria-label="Perfil">
+                    <img class="perfil-icone" src="/icones/perfil-de-usuario (1).png" alt="Perfil" width="27px" height="27px">
+                </a>
+                <a href="favoritos.html" aria-label="Favoritos">
+                    <img class="star-icone" src="/icones/favorito.png" alt="Favoritos" width="25px" height="25px">
+                </a>
+                <a href="carrinho.html" aria-label="Carrinho">
+                    <img class="carrinho-icone" src="/icones/vista-lateral-vazia-do-carrinho-de-compras.png" alt="Carrinho" width="25px" height="25px">
+                </a>
+                <a href="aj e sp.html" aria-label="FAQ">
+                    <img class="faq-icone" src="/icones/botao-circular-preenchido-de-faq.png" alt="FAQ" width="25px" height="25px">
+                </a>
+            </div>
+        </div>
     </nav>
 
     <section class="user">
@@ -30,9 +78,9 @@
     <main>
         <section class="navegacao">
             <h1>Minha Conta</h1>
-            <a href="#">Meus Pedidos</a>
+            <a href="historico.html">Meus Pedidos</a>
             <a href="#" class="inserido">Dados Pessoais</a>
-            <a href="#">Formas de Pagamento</a>
+            <a href="formas_pagamentos.html">Formas de Pagamento</a>
             <a href="#">Cupons</a>
             <a href="#">Endereço</a> 
             <a href="#">Segurança</a>
@@ -66,7 +114,7 @@
                                     <P>Nome</P>
                                     <section class="info">
                                          <p>
-                                            Madson Dantas Zacarias
+                                            Madson Dantas Zacarias Ribeiro
                                          </p>
                                     </section>
                                 </section>
