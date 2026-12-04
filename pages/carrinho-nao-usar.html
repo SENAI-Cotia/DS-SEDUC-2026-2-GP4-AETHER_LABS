@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrinho</title>
+    <link rel="stylesheet" href="/styles/carrinho.css">
+</head>
+<body>
+
+    <div class="navbar">
+        <div class="navlinks">
+            <img src="/imagens/logoSimples.png" alt="" width="69px" height="77px">
+            <a href="home.html" id="inicio">Inicio</a>
+            
+            <details name="menu-navbar">
+                <summary>Sobre nós</summary>
+                <div class="dropdown-menu">
+                    <a href="contatos.html">Contatos</a>
+                    <a href="#">História</a>
+                </div>
+            </details>
+
+            <details name="menu-navbar">
+                <summary>Produtos</summary>
+                <div class="dropdown-menu">
+                    <a href="#">Catalogo</a>
+                    <a href="#">Computador quantico</a>
+                </div>
+            </details>
+
+            <details name="menu-navbar">
+                <summary>Aquisições</summary>
+                <div class="dropdown-menu">
+                    <a href="pedidos.html">Pedidos</a>
+                    <a href="pagamentos.html">Pagamentos</a>
+                </div>
+            </details>
+        </div>
+
+        <div class="icones">
+            <img class="perfil-icone" src="/icones/perfil-de-usuario (1).png" alt="" width="27px" height="27px">
+            <img src="/icones/favorito.png" alt="" width="25px" height="25px">
+            <img src="/icones/vista-lateral-vazia-do-carrinho-de-compras.png" alt="" width="25px" height="25px">
+            <img src="/icones/botao-circular-preenchido-de-faq.png" alt="" width="25px" height="25px">
+        </div> 
+    </div>
+
+    <main>
+        <div class="titulo">Seu Carrinho</div>
+        <div class="content">
+            <section>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Produto</th>
+                            <th>Preço</th>
+                            <th>Quantidade</th>
+                            <th>Total</th>
+                            <th></th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <!-- Adicionado id na linha para poder remover -->
+                        <tr id="linha-produto">
+                            <td>
+                                <div class="content-produto">
+                                    <img src="/imagens/carrinho/produto2.png" style="width: 100px; height: 100px;">
+                                    <div class="text-produto">
+                                        <div class="nome">Computador do Paraguai</div>
+                                        <div class="categoria">Feito na china</div>
+                                    </div>
+                                </div>
+                            </td>
+                            <td>
+                                <div class="preco-padrao">
+                                    R$ <span id="preco1">20</span>
+                                </div>
+                            </td>
+                            <td>
+                                <div class="content-button">
+                                    <button class="button-menos" onclick="subtrair()">-</button>
+                                    <span id="quantidade">1</span>
+                                    <button class="button-mais" onclick="adicionar()">+</button>
+                                </div>
+                            </td>
+                            <td>
+                                <div class="preco-total">
+                                    <!-- Adicionado id para atualizar o total do item -->
+                                    <span id="total-item">R$ 20,00</span>
+                                </div>
+                            </td>
+                            <td><button class="button-remover" onclick="remover()">X</button></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <aside>
+                <h5>Finalize seu pedido</h5>
+                <h1>Finalize agora seu pedido</h1>
+
+                <div class="container-resumo">
+                    <div class="coisa1">
+                        <h4>subtotal</h4>
+                        <h4>desconto</h4>
+                        <h4>frete</h4>
+                        <h4>cupom</h4>
+                    </div>
+                    <div class="coisa2">
+                        <!-- Adicionados ids para atualizar o resumo -->
+                        <h4 id="subtotal">R$ 20,00</h4>
+                        <h4 id="desconto">15%</h4>
+                        <h4>gratis</h4>
+                        <h4>H6R2T3</h4>
+                    </div>
+                </div>
+
+                <hr>
+
+                <h3 id="total-geral">Total: R$ 17,00</h3>
+
+                <button class="finalizar" onclick="finalizarPedido()">Finalizar pedido</button>
+            </aside>
+        </div>
+    </main>
+
+    <script>
+        // Guarda o preço unitário fixo logo ao carregar a página
+        const precoUnitario = Number(document.getElementById("preco1").textContent);
+        const percentualDesconto = 0.15; // 15%
+
+        // Formata números para o padrão brasileiro (ex: R$ 20,00)
+        function formatarMoeda(valor) {
+            return valor.toLocaleString("pt-BR", {
+                style: "currency",
+                currency: "BRL"
+            });
+        }
+
+        // Recalcula o total da linha, o subtotal e o total com desconto
+        function atualizarCarrinho() {
+            const spanQtd = document.getElementById("quantidade");
+            const quantidade = spanQtd ? Number(spanQtd.textContent) : 0;
+
+            const subtotal = precoUnitario * quantidade;
+            const valorDesconto = subtotal * percentualDesconto;
+            const totalFinal = subtotal - valorDesconto; // Frete grátis
+
+            const totalItem = document.getElementById("total-item");
+            if (totalItem) {
+                totalItem.innerText = formatarMoeda(subtotal);
+            }
+
+            document.getElementById("subtotal").innerText = formatarMoeda(subtotal);
+            document.getElementById("total-geral").innerText = "Total: " + formatarMoeda(totalFinal);
+        }
+
+        function adicionar() {
+            const spanQtd = document.getElementById("quantidade");
+            let valor = Number(spanQtd.textContent);
+
+            if (valor < 30) {
+                valor++;
+                spanQtd.innerText = valor;
+                atualizarCarrinho();
+            }
+        }
+
+        function subtrair() {
+            const spanQtd = document.getElementById("quantidade");
+            let valor = Number(spanQtd.textContent);
+
+            if (valor > 0) {
+                valor--;
+                spanQtd.innerText = valor;
+                atualizarCarrinho();
+            }
+        }
+
+        function remover() {
+            const linha = document.getElementById("linha-produto");
+            if (linha) {
+                linha.remove();
+            }
+            atualizarCarrinho(); // Zera o subtotal e o total automaticamente
+        }
+
+        function finalizarPedido() {
+            alert("Pedido finalizado!");
+        }
+
+        // Garante que os valores iniciais já estejam calculados ao abrir a página
+        atualizarCarrinho();
+    </script>
+</body>
+</html>
