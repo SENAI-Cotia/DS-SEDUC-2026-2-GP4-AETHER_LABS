@@ -195,3 +195,7 @@ summary:hover{
 #sobre-nos {
     color: #FFC107;
 }
+body{
+  overflow: hidden;
+  background-color: black ;
+}
