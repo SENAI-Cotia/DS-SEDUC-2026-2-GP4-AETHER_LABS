@@ -40,6 +40,11 @@ body {
   cursor: pointer;
 }
 
+.navlinks .ativo {
+  color: #FFC107;
+}
+
+
 details {
   position: relative;
 }
