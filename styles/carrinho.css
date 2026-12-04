@@ -108,6 +108,7 @@ main .content{
 }
 main section{
     flex: 1;
+    margin-left: 3%;
 }
 main table{
     width: 100%;
@@ -262,4 +263,9 @@ aside .finalizar{
     width: 90%;
     height: 35px;
     margin: 10px 20px 0px 20px;
+}
+
+
+.escondido{
+    display: none;
 }
