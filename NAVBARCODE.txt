@@ -1,70 +1,65 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="/styles/landingpage.css">
-</head>
-<body>
-    <div class="navbar">
+  <div class="navbar">
         <div class="navlinks">
             <img src="/imagens/logoSimples.png" alt="" width="69px" height="77px">
-            <a href="home.html" id="inicio">Inicio</a>
+            <a href="landingpage.html" id="inicio">Inicio</a>
             
             <details name="menu-navbar">
-                <summary>Sobre nós</summary>
+                <summary id="sobre-nos">Sobre nós</summary>
                 <div class="dropdown-menu">
                     <a href="contatos.html">Contatos</a>
-                    <a href="#">História</a>
+                    <a href="sobre.html">Sobre Nós</a>
+                    <a href="historia.html">História</a>
                 </div>
             </details>
 
             <details  name="menu-navbar">
                 <summary>Produtos</summary>
                 <div class="dropdown-menu">
-                    <a href="#">Catalogo</a>
-                    <a href="#">Computador quantico</a>
+                    <a href="produtos.html">Catalogo</a>
+                    <a href="cd produtos.html">Cuidados</a>
                 </div>
             </details>
 
             <details  name="menu-navbar">
                 <summary>Aquisições</summary>
                 <div class="dropdown-menu">
-                    <a href="pedidos.html">Pedidos</a>
+                    <a href="pedido.html">Pedidos</a>
+                    <a href="entregadopedido.html">Acompanhe Sua entrega</a>
                     <a href="pagamentos.html">Pagamentos</a>
                 </div>
             </details>
         </div>
 
-
        
         <div class="icones">
-            <img class="perfil-icone"   src="/icones/perfil-de-usuario (1).png" alt="" width="27px" height="27px">
-            <img src="/icones/favorito.png" alt="" width="25px" height="25px">
-            <img src="/icones/vista-lateral-vazia-do-carrinho-de-compras.png" alt="" width="25px" height="25px">
-            <img src="/icones/botao-circular-preenchido-de-faq.png" alt="" width="25px" height="25px">
-        </div> 
+            <a href="dados_pessoais.html" aria-label="Perfil">
+                <img class="perfil-icone" src="/icones/perfil-de-usuario (1).png" alt="Perfil" width="27px" height="27px">
+            </a>
+            <a href="favoritos.html" aria-label="Favoritos">
+                <img class="star-icone" src="/icones/favorito.png" alt="Favoritos" width="25px" height="25px">
+            </a>
+            <a href="carrinho.html" aria-label="Carrinho">
+                <img class="carrinho-icone" src="/icones/vista-lateral-vazia-do-carrinho-de-compras.png" alt="Carrinho" width="25px" height="25px">
+            </a>
+            <a href="aj e sp.html" aria-label="FAQ">
+                <img class="faq-icone" src="/icones/botao-circular-preenchido-de-faq.png" alt="FAQ" width="25px" height="25px">
+            </a>
+</div>
     </div>
-        
-</body>
-</html>
 
+CSS navbar
 
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
 
-
-
-CSS
-
-*{
-    margin: 0;
-    padding: 0;
-}
 #inicio {
     font-size: 20px;
     color: #FFC107;
 }
 .navbar {
+    position: sticky;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
     min-width: 100vh;
     padding: 10px;
     background-color: rgb(0, 0, 0);
@@ -120,11 +115,26 @@ details {
 }
 summary:hover{
     color: #FFC107;
+
 }
 
 .icones {
     display: flex;
+    align-items: center;
     gap: 25px;
-    filter: invert(1);
     margin-right: 50px;
+}
+
+.icones a {
+    display: flex;
+}
+
+.icones img {
+    filter: brightness(0) invert(1); /* branco */
+  
+}
+
+.icones a:hover img {
+    filter: brightness(0) invert(65%) sepia(100%) saturate(436%) brightness(96%) contrast(101%); /* #f5b800 */
+    transition: 0.2s
 }

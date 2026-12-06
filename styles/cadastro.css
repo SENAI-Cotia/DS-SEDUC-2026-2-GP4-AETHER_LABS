@@ -1,3 +1,6 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
 *{
     margin: 0;
     padding: 0;
@@ -6,15 +9,15 @@
 
 body{
     background-color: black;
-    
+    font-family: 'Poppins' , sans-serif;
 }
 
 .pai{
     background-color: black;
-   display: flex;
-   justify-content: center;
-   align-items: center;
-   height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
 }
 .filho{
     border: 2px solid transparent;
@@ -28,18 +31,16 @@ body{
 }
 .neto{
     border: 0.5px solid #FFC107;
-     width: 80%;
-    height:75vh;
+    width: 80%;
+    height: 75vh;
     border-radius: 8px;
-    
-    
 }
 .neto img {
-    margin-top: 30px;
+    margin-top: 20px;
 }
 
 .textos {
-    margin-top: 20px;
+    margin-top: 15px;
     text-align: center;
 }
 .textos h1 {
@@ -57,10 +58,14 @@ h2{
     align-items: center;
 }
 #conta {
-  display: block;
-  width: 350px; 
-  margin: 0 auto;
-  text-align: left;
+    display: block;
+    width: 55%;
+    margin: 8px auto 0;
+    text-align: left;
+    font-family: 'poopins', sans-serif;
+    font-size: 12px;
+    color: #448AFF;
+    text-decoration: none;
 }
 #id_nascimento {
     color: #20202062;
@@ -72,48 +77,19 @@ h3{
     display: flex;
     justify-content: center;
     align-items: center;
-    
 }
 img{
     height: 65px;
     width: 60px;
     margin: 0 auto;
     display: block;
+}
     
-}
-.google{
-    font-family: 'poopins', sans-serif;
-    font-size: 7px;
-    color: rgb(10, 10, 10);
-    border: 1px solid black;
-    background-color: white;
-    height: 6%;
-    max-width: 300px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    margin: 0 auto;
-    border-radius: 15px;
-    margin-top: 10%;
 
-}
-.google-logo{
-    height: 25px;
-    width: 25px;
-    position: absolute;
-    margin-right: 13%;
-}
-.google h1{
-    font-weight: 555;
-    position: absolute;
-    margin-top: 2px;
-    margin-left: 32px;
-}
 .linha{
     background-color: white;
     width: 180px;   
     height: 1px;
-    
     margin-top: 4%;
     margin-left: 10px;
 }
@@ -121,7 +97,7 @@ img{
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 15px;
+   
     width: 80%;
     margin: 0 auto;
     margin-top: 20px;
@@ -133,13 +109,12 @@ p{
 }
 
 .campos{
-    width: 100;
+    width: 100%;
     display: flex;
     flex-direction: column;
-    gap: 20px;
+    gap: 13px;
     align-items: center;
-    margin-top: 5%;
-    
+    margin-top: 7%;
 }
 .campos input{
     font-family: 'poopins', sans-serif;
@@ -149,35 +124,27 @@ p{
     border: 1px solid black;
     padding-left: 10px;
     color: #202020;
+  
 }
-
+input 
 .campos ::placeholder{
     color:#20202062
 }
-
-.lembrar{
-
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    width: 70%;
-    margin: 10px auto;
-    margin-top: 30px;
-    
+.campos input:hover {
+    border: 1px solid #FFC107;
 }
-.opcoes{
-     display: flex;
-    align-items: center;
-    gap: 5px;
-}
+
+
+
+
 .opcoes p{
-     font-family: 'poopins', sans-serif;
+    font-family: 'poopins', sans-serif;
     margin-top: 0px;
     font-size: 15px;
     color: #D4AF37;
 }
 .lembrar a{
-     font-family: 'poopins', sans-serif;
+    font-family: 'poopins', sans-serif;
     text-decoration: none;
     font-size: 15px;
     color: #D4AF37;
@@ -188,61 +155,61 @@ p{
 .termos{
     font-family: 'poopins', sans-serif;
     text-align: center;
-     margin-top: 50px;
     font-size: 12px;
+    margin-top: 3%;
 }
 .termos strong{
-   
     color: #417BD5;
 }
 
-.entrar{
+.cadastro{
     font-family: 'poopins', sans-serif;
-    width: 100;
+    width: 100%;
     display: flex;
     flex-direction: column;
     gap: 20px;
     align-items: center;
-    margin-top: 10%;
+    margin-top: 13%;
     justify-content: center;
-    align-items: center;
-    text-align: center;
-
+  
 }
-.entrar a{
-    background-color: #D4AF37;
+.cadastro a{
+    background-color: #FFC107;
     text-decoration: none;
     height: 5vh;
     width: 50%;
     border-radius: 20px;
-
     display: flex;
     justify-content: center;
     align-items: center;
     text-align: center;
     color: black;
-    font-weight:bold;
+    font-weight: 650;
+}
+.cadastro2{
+    font-family: 'poopins', sans-serif;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+    margin-top: 2%;
+    justify-content: center;
+  
+}
+.cadastro2 a{
+    background-color: #FFC107;
+    text-decoration: none;
+    height: 5vh;
+    width: 50%;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: black;
+    font-weight: bold;
 }
 .entrar a:hover{
     background-color: #e4e4e4;
 }
-#conta {
-    margin-top: 5px;
-    font-family: 'poopins', sans-serif;
-    font-size: 12px;
-    color: #448AFF;
-   
-    text-decoration: none;
-}
-input[type="date"]::-webkit-calendar-picker-indicator {
-  margin-right: 12px; 
-  cursor: pointer;
-}
-
-input[type="number"]::-webkit-outer-spin-button,
-input[type="number"]::-webkit-inner-spin-button {
-  -webkit-appearance: none;
-  margin: 0;
-}
-
-

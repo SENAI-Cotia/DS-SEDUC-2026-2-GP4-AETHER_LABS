@@ -79,58 +79,24 @@
                                     </div>
                                 </div>
                             </td>
-                            <td>R$ 0,20</td>
+                            <td>
+                                <div class="preco-padrao">
+                                    <span id="preco1">20</span>
+                                </div>
+                            </td>
                             <td>
                                 <div class="content-button">
-                                    <button class="button-menos">-</button>
-                                        <span>2</span>
-                                    <button class="button-mais">+</button>
+                                    <button class="button-menos" onclick="subtrair()">-</button>
+                                        <span id="quantidade">1</span>
+                                    <button class="button-mais" onclick="adicionar()">+</button>
                                 </div>
                             </td>
-                            <td>R$ 0,40</td>
-                            <td><button class="button-remover">x</button></td>
-                        </tr>
-                        <tr>
                             <td>
-                                <div class="content-produto">
-                                    <img src="/imagens/carrinho/produto2.png" style="width: 100px; height: 100px;">
-                                    <div class="text-produto">
-                                        <div class="nome">Computador do Paraguai</div>
-                                        <div class="categoria">Feito na china</div>
-                                    </div>
+                                <div class="preco-total">
+                                    <span>R$ 0,20</span>
                                 </div>
                             </td>
-                            <td>R$ 0,20</td>
-                            <td>
-                                <div class="content-button">
-                                    <button class="button-menos">-</button>
-                                        <span>2</span>
-                                    <button class="button-mais">+</button>
-                                </div>
-                            </td>
-                            <td>R$ 0,40</td>
-                            <td><button class="button-remover">x</button></td>
-                        </tr>
-                        <tr>
-                            <td>
-                                <div class="content-produto">
-                                    <img src="/imagens/carrinho/produto2.png" style="width: 100px; height: 100px;">
-                                    <div class="text-produto">
-                                        <div class="nome">Computador do Paraguai</div>
-                                        <div class="categoria">Feito na china</div>
-                                    </div>
-                                </div>
-                            </td>
-                            <td>R$ 0,20</td>
-                            <td>
-                                <div class="content-button">
-                                    <button class="button-menos">-</button>
-                                        <span>2</span>
-                                    <button class="button-mais">+</button>
-                                </div>
-                            </td>
-                            <td>R$ 0,40</td>
-                            <td><button class="button-remover">x</button></td>
+                            <td><button class="button-remover" onclick="remover()">X</button></td>
                         </tr>
                     </tbody>
                     <!-- Não esquecer o conteudo dentro dessa tabela -->
@@ -159,7 +125,7 @@
 
                 <h3>Total: 0,30</h3>
 
-                <button class="finalizar">Finalizar pedido</button>
+                <button class="finalizar" onclick="window.location.href='/pages/carrinho-nao-usar.html'">Finalizar pedido</button>
             </aside>
             
         </div>
@@ -169,4 +135,39 @@
 
         
 </body>
+    <script>
+
+        const preco1 = document.getElementById("preco1")
+
+
+        // botoes adicionar, subtrair e remover 
+        function adicionar() {
+            let i = document.getElementById("quantidade");
+            let valor = Number(i.textContent)
+            if( valor < 30){
+                i.innerText = valor + 1
+            }
+
+            console.log("aqui é o valor", valor)
+            console.log(preco1.innerText * valor)
+
+            document.getElementById("preco1").innerHTML = valor
+            
+        }
+        function subtrair() {
+            let i = document.getElementById("quantidade");
+            let valor = Number(i.textContent)
+            if( valor > 0){
+                i.innerText = valor - 1
+            }
+            document.getElementById("preco1").innerHTML = valor
+        }
+        function remover(){
+
+        }
+        // botoes adicionar, subtrair e remover
+
+
+
+    </script>
 </html>

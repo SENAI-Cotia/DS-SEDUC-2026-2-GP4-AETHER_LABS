@@ -4,50 +4,58 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Rastreamento de Pedido</title>
-    <link rel="stylesheet" href="/styles/entrega.css">
+    <link rel="stylesheet" href="../styles/entrega.css">
 </head>
 <body>
 
-    
-        
-            <header class="navbar">
-                <div class="navlinks">
-                    <img src="/imagens/logoSimples.png" alt="" width="69px" height="77px">
-                    <a href="home.html" id="inicio">Inicio</a>
-                    
-                    <details name="menu-navbar">
-                        <summary>Sobre nós</summary>
-                        <div class="dropdown-menu">
-                            <a href="contatos.html">Contatos</a>
-                            <a href="#">História</a>
-                        </div>
-                    </details>
-
-                    <details name="menu-navbar">
-                        <summary>Produtos</summary>
-                        <div class="dropdown-menu">
-                            <a href="#">Catalogo</a>
-                            <a href="#">Computador quantico</a>
-                        </div>
-                    </details>
-
-                    <details name="menu-navbar">
-                        <summary>Aquisições</summary>
-                        <div class="dropdown-menu">
-                            <a href="pedidos.html">Pedidos</a>
-                            <a href="pagamentos.html">Pagamentos</a>
-                        </div>
-                    </details>
+      <div class="navbar">
+        <div class="navlinks">
+            <img src="/imagens/logoSimples.png" alt="" width="69px" height="77px">
+            <a href="landingpage.html" id="inicio">Inicio</a>
+            
+            <details name="menu-navbar">
+                <summary id="sobre-nos">Sobre nós</summary>
+                <div class="dropdown-menu">
+                    <a href="contatos.html">Contatos</a>
+                    <a href="sobre.html">Sobre Nós</a>
+                    <a href="historia.html">História</a>
                 </div>
+            </details>
 
-                <div class="icones">
-                    <img class="perfil-icone" src="/icones/perfil-de-usuario (1).png" alt="" width="27px" height="27px">
-                    <img src="/icones/favorito.png" alt="" width="25px" height="25px">
-                    <img src="/icones/vista-lateral-vazia-do-carrinho-de-compras.png" alt="" width="25px" height="25px">
-                    <img src="/icones/botao-circular-preenchido-de-faq.png" alt="" width="25px" height="25px">
-                </div> 
-            </header>
-        
+            <details  name="menu-navbar">
+                <summary>Produtos</summary>
+                <div class="dropdown-menu">
+                    <a href="produtos.html">Catalogo</a>
+                    <a href="cd produtos.html">Cuidados</a>
+                </div>
+            </details>
+
+            <details  name="menu-navbar">
+                <summary id="adicionar-cor">Aquisições</summary>
+                <div class="dropdown-menu">
+                    <a href="pedido.html">Pedidos</a>
+                    <a href="entregadopedido.html">Acompanhe Sua entrega</a>
+                    <a href="pagamentos.html">Pagamentos</a>
+                </div>
+            </details>
+        </div>
+
+       
+        <div class="icones">
+            <a href="dados_pessoais.html" aria-label="Perfil">
+                <img class="perfil-icone" src="/icones/perfil-de-usuario (1).png" alt="Perfil" width="27px" height="27px">
+            </a>
+            <a href="favoritos.html" aria-label="Favoritos">
+                <img class="star-icone" src="/icones/favorito.png" alt="Favoritos" width="25px" height="25px">
+            </a>
+            <a href="carrinho.html" aria-label="Carrinho">
+                <img class="carrinho-icone" src="/icones/vista-lateral-vazia-do-carrinho-de-compras.png" alt="Carrinho" width="25px" height="25px">
+            </a>
+            <a href="aj e sp.html" aria-label="FAQ">
+                <img class="faq-icone" src="/icones/botao-circular-preenchido-de-faq.png" alt="FAQ" width="25px" height="25px">
+            </a>
+</div> 
+    </div>
 
     <section class="banner">
         <h1>Sua máquina chega até você com <span class="destaque">segurança</span></h1>
@@ -55,70 +63,110 @@
 
         <div class="info-pedido">
             <div class="esquerda">
-                <img src="computador.png" alt="" class="img-pc">
+                <img src="../img/computador.jpg" alt="" class="img-pc">
                 <div class="codigo-entrega">
                     <span class="tipo">*Entrega padrão</span>
                     <span class="codigo">BR2709222425 📋</span>
                 </div>
             </div>
-
-            <div class="direita">
-                <div class="espaco-robo">
-                    <img src="robo.png" alt="" class="img-robo">
-                </div>
-                <button class="btn-detalhes">Detalhes do pedido</button>
-            </div>
         </div>
     </section>
 
-    <main class="rastreio">
-        <div class="status-atual">
-            <span class="hora">14:30</span>
-            <img src="favorito.png" alt="" class="img-check">
-            <div class="texto-status">
-                <h2>Pedido entregue.</h2>
-                <p>Recebido por: Felippe</p>
+    <main class="conteudo-principal">
+        <div class="rastreio">
+            <div class="status-atual">
+                <span class="hora">14:30</span>
+                <img src="../img/favorito.png" alt="" class="img-check">
+                <div class="texto-status">
+                    <h2>Pedido entregue.</h2>
+                    <p>Recebido por: Felippe na portaria principal do endereço cadastrado com assinatura confirmada.</p>
+                </div>
+            </div>
+
+            <div class="etapa-rastreio">
+                <span class="hora">12:25</span>
+                <div class="marcador-etapa">
+                    <img src="../img/bola_da_torres.png" alt="" class="img-ponto">
+                </div>
+                <p>Pedido em rota de entrega para seu endereço, aguarde pelas próximas horas com um responsável disponível no local para recebimento.</p>
+            </div>
+
+            <div class="etapa-rastreio">
+                <span class="hora">08:17</span>
+                <div class="marcador-etapa">
+                    <img src="../img/bola_da_torres.png" alt="" class="img-ponto">
+                </div>
+                <p>Seu pedido chegou ao último centro logístico São Paulo - SP e já está passando pela triagem final de distribuição regional.</p>
+            </div>
+
+            <div class="etapa-rastreio">
+                <span class="hora">21:08</span>
+                <div class="marcador-etapa">
+                    <img src="../img/bola_da_torres.png" alt="" class="img-ponto">
+                </div>
+                <p>Seu pedido saiu do centro logístico Barueri - SP em transporte dedicado monitorado rumo à central de distribuição da capital.</p>
+            </div>
+
+            <div class="etapa-rastreio">
+                <span class="hora">15:20</span>
+                <div class="marcador-etapa">
+                    <img src="../img/bola_da_torres.png" alt="" class="img-ponto">
+                </div>
+                <p>Seu pedido está em separação no centro logístico Barueri - SP com conferência técnica dos componentes e lacre de segurança.</p>
+            </div>
+
+            <div class="etapa-rastreio">
+                <span class="hora">10:15</span>
+                <div class="marcador-etapa">
+                    <img src="../img/bola_da_torres.png" alt="" class="img-ponto">
+                </div>
+                <p>Seu pedido chegou ao centro logístico Barueri - SP após liberação completa e vistoria de qualidade no laboratório.</p>
+            </div>
+
+            <div class="etapa-rastreio">
+                <span class="hora">06:40</span>
+                <div class="marcador-etapa">
+                    <img src="../img/bola_da_torres.png" alt="" class="img-ponto">
+                </div>
+                <p>Pedido coletado pela transportadora especializada com seguro integral ativado para todo o trajeto até o destino.</p>
+            </div>
+
+            <div class="etapa-rastreio">
+                <span class="hora">18:10</span>
+                <div class="marcador-etapa">
+                    <img src="../img/bola_da_torres.png" alt="" class="img-ponto">
+                </div>
+                <p>Nota fiscal eletrônica emitida, embalagem reforçada finalizada e etiqueta de rastreamento vinculada ao seu pedido.</p>
+            </div>
+
+            <div class="etapa-rastreio">
+                <span class="hora">11:00</span>
+                <div class="marcador-etapa">
+                    <img src="../img/bola_da_torres.png" alt="" class="img-ponto">
+                </div>
+                <p>Pagamento aprovado com sucesso e ordem de montagem e envio confirmada pela nossa equipe técnica.</p>
             </div>
         </div>
 
-        <div class="etapa-rastreio">
-            <span class="hora">12:25</span>
-            <div class="marcador-etapa">
-                <img src="bola da torres.png" alt="" class="img-ponto">
+        <div class="lado-direito">
+            <div class="galeria-tombada">
+                <img src="../img/images (1).jpg" alt="" class="card-foto f1">
+                <img src="../img/images.jpg" alt="" class="card-foto f2">
+                <img src="../img/img8.webp" alt="" class="card-foto f3">
+                <img src="../img/LTQ-XL.jpg-650.avif" alt="" class="card-foto f4">
+                <img src="../img/novera.webp" alt="" class="card-foto f5">
             </div>
-            <p>Pedido em rota de entrega para seu endereço, aguarde pelas próximas horas</p>
-        </div>
 
-        <div class="etapa-rastreio">
-            <span class="hora">08:17</span>
-            <div class="marcador-etapa">
-                <img src="bola da torres.png" alt="" class="img-ponto">
-            </div>
-            <p>Seu pedido chegou ao último centro logistico São paulo - SP</p>
-        </div>
+            <div class="direita-inferior">
+                <div class="bloco-robo">
+                    <p class="mensagem-robo">Precisa de ajuda com a entrega? Fale com nossa equipe!</p>
+                    <div class="espaco-robo">
+                        <img src="../img/img-4.png" alt="" class="img-robo">
+                    </div>
+                </div>
 
-        <div class="etapa-rastreio">
-            <span class="hora">21:08</span>
-            <div class="marcador-etapa">
-                <img src="bola da torres.png" alt="" class="img-ponto">
+                <button class="btn-detalhes">Detalhes do pedido</button>
             </div>
-            <p>Seu pedido saiu do centro logístico Barueri - SP</p>
-        </div>
-
-        <div class="etapa-rastreio">
-            <span class="hora">15:20</span>
-            <div class="marcador-etapa">
-                <img src="bola da torres.png" alt="" class="img-ponto">
-            </div>
-            <p>Seu pedido está em separação no centro logístico Barueri - SP</p>
-        </div>
-
-        <div class="etapa-rastreio">
-            <span class="hora">10:15</span>
-            <div class="marcador-etapa">
-                <img src="bola da torres.png" alt="" class="img-ponto">
-            </div>
-            <p>Seu pedido chegou ao centro logístico Barueri - SP</p>
         </div>
     </main>
 
