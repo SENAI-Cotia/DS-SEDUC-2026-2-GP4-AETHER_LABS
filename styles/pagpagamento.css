@@ -342,7 +342,10 @@ hr{border:0;
     font-weight:bold;
     font-size:14px;
     margin-top:20px;
-    cursor:pointer
+    cursor:pointer;
+    text-decoration: none;
+    
+
 }
 
 .qr img{
