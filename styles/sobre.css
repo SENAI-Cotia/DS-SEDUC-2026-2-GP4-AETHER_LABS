@@ -84,14 +84,15 @@ summary:hover{
 }
 
 .icones img {
-    filter: brightness(0) invert(1);
+    filter: brightness(0) invert(1); /* branco */
   
 }
 
 .icones a:hover img {
-    filter: brightness(0) invert(65%) sepia(100%) saturate(436%) brightness(96%) contrast(101%);
+    filter: brightness(0) invert(65%) sepia(100%) saturate(436%) brightness(96%) contrast(101%); /* #f5b800 */
     transition: 0.2s
 }
+
 
 
 .aether-content,

@@ -7,7 +7,7 @@
 
 body{
     background-color: black;
-    
+    overflow-x: hidden;
     
 }
 
@@ -16,6 +16,10 @@ body{
     color: #ffffff;
 }
 .navbar {
+    position: sticky;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
     min-width: 100vh;
     padding: 10px;
     background-color: rgb(0, 0, 0);
@@ -42,7 +46,6 @@ body{
     color: rgb(255, 255, 255);
     cursor: pointer;
 }
-
 
 
 details {
@@ -72,20 +75,32 @@ details {
 }
 summary:hover{
     color: #FFC107;
-}   
+
+}
 
 .icones {
     display: flex;
+    align-items: center;
     gap: 25px;
-    margin-right: 50px;
+    margin-right: 35px;
 }
 
-.icones img:not(.perfil-icone) {
-    filter: invert(1);
+.icones a {
+    display: flex;
 }
 
-.icones .perfil-icone {
-    filter: brightness(0) saturate(100%) invert(76%) sepia(91%) saturate(1200%) hue-rotate(359deg) brightness(102%) contrast(105%);
+.icones img {
+    filter: brightness(0) invert(1); /* branco */
+  
+}
+
+.icones a:hover img {
+    filter: brightness(0) invert(65%) sepia(100%) saturate(436%) brightness(96%) contrast(101%); /* #f5b800 */
+    transition: 0.2s
+}
+
+.icones .perfil-icone{
+    filter: brightness(0) invert(65%) sepia(100%) saturate(436%) brightness(96%) contrast(101%);
 }
 
 .user{
