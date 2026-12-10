@@ -2,7 +2,7 @@
 
 > Inovação & Tecnologia Futura
 
-Site de uma loja fictícia de computadores quânticos, desenvolvido pelo **Grupo 4 (GP4)** como projeto escolar de Desenvolvimento de Sistemas (SENAI Cotia / SEDUC, 2026/2).
+Site de uma loja fictícia de computadores quânticos, desenvolvido pelo **Grupo 4 (GP4)** como projeto escolar de Desenvolvimento de Sistemas (SENAI Cotia / SEDUC, 2026/2 Semestre).
 
 O projeto simula a jornada de um cliente: login, catálogo de produtos, carrinho, pagamento, acompanhamento da entrega e área da conta. É um protótipo de **front-end**: não há back-end nem banco de dados, e as informações exibidas são demonstrativas.
 
