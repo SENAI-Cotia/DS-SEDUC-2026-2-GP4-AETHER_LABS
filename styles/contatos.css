@@ -38,6 +38,7 @@ body {
   text-decoration: none;
   color: #ffffff;
   cursor: pointer;
+  font-size: 20px;
 }
 
 .navlinks .ativo {
