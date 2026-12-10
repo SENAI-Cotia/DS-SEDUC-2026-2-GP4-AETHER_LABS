@@ -296,10 +296,9 @@ main{
     font-size: 20px;
 }
 
-.cartoes .escudo{
+.ativo .escudo{
     width: 30px;
     height: 30px;
-    
 }
 
 .dados_cartao{
