@@ -1,74 +1,75 @@
- @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
 
 * {
     margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
+body {
+    background-color: #000;
+    font-family: "Poppins", sans-serif;
+    color: aliceblue;
 }
-body{
-    background-color: rgb(0, 0, 0);
-    font-family: "Poppins", sans-serif; 
+
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 30px 20px;
+    text-align: center;
 }
-img{
+
+img {
     width: 200px;
     height: 200px;
+    margin-bottom: 15px;
+}
 
-   
+h1 {
+    font-size: 32px;
+    margin-bottom: 50px;
 }
-.container{
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  flex-direction: column;
-  padding: 10px 20px;
-  background-color:  #000000;
-  color: white;
-  text-decoration: none;
-  border-radius: 7px;
 
-  margin-top:10px;
-  width: 100%;
-  height: 100vh;
- 
+label {
+    color: #888;
+    font-size: 30px;
+    margin-bottom: 15px;
 }
-h1{
-    color: aliceblue;
-    text-align: center;
-}
-h2{
-    color: #555555;
-    text-align: center;
-}
-.code-1{
-       color: #555555;
-    text-align: center;
-}
-label{
 
-      color: #888888;
-      font-size: 20px;
-      margin-bottom: 0.6rem;
-      
-    
+input {
+    width: 100%;
+    max-width: 368px;
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid #555;
+    color: #fff;
+    font-size: 30px;
+    text-align: center;
+    margin-bottom: 30px;
+    outline: none;
 }
-input::placeholder {
-  color: #777777;
-  font-size: 30px;
+
+input:focus {
+    border-bottom-color: #FFC107;
 }
-input{
-    background: transparent; /* Remove o fundo branco padrão */
-      border: none; /* Remove todas as bordas */
-      border-bottom: 1px solid #555555; /* Mantém apenas a linha inferior */
-      font-size: 1rem;
-    color: #ffffff;
-    font-size: 33px;
-     margin-bottom: 50px;
-    
-    }
-     .container a{
-   background-color: #FFC107 ;
-    padding: 25px 140px;
-    color: white;
-    text-decoration: none;
-     border-radius: 7px;
-     text-align: center;
+
+.botao {
+    margin-top: 20px;
+    padding: 25px 50px;
+    background-color: #FFC107;
+    color: #fff;
+    border: none;
+    border-radius: 7px;
+    font-family: inherit;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.botao:focus-visible {
+    outline: 2px solid #fff;
+    outline-offset: 3px;
 }
