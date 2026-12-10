@@ -7,7 +7,7 @@
 
 body{
     background-color: black;
-    font-family: "Poppins", sans-serif;
+    
     
 }
 
@@ -99,6 +99,7 @@ summary:hover{
     justify-content: flex-end;
     margin-bottom: 20px;
     margin-top: 40px;
+    font-family: "Poppins", sans-serif; 
 }
 
 .circulo{
@@ -157,7 +158,7 @@ figure img{
 }
 
 main{
-  
+    font-family: "Poppins", sans-serif;
     width: 90%;
     height: 600px;
     display: flex;
