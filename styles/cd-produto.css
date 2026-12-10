@@ -229,6 +229,7 @@ summary:hover{
 .suporte-cta p {
   font-size: 0.95rem;
   color: #e0e0e0;
+  font-family: 'Inter', sans-serif;
 }
 
 .btn-suporte {
@@ -240,11 +241,15 @@ summary:hover{
   font-size: 0.9rem;
   font-weight: 500;
   transition: all 0.25s ease;
+  font-family: 'Inter', sans-serif;
+
+  
 }
 
 .btn-suporte:hover {
   background-color: #f5b800;
   color: #000000;
+  
 }
 
 
