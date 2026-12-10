@@ -1,0 +1,264 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #09090b;
+  color: #ffffff;
+}
+
+
+.navbar {
+  position: sticky;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+  padding: 10px 20px;
+  background-color: #000000;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 2px solid #FFC107;
+  max-height: 103px;
+}
+
+.navlinks {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+  font-size: 20px;
+}
+
+.navlinks a,
+.navlinks summary {
+  text-decoration: none;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+details {
+  position: relative;
+}
+
+.dropdown-menu {
+  position: absolute;
+  margin-top: 8px;
+  background-color: rgb(39, 41, 43);
+  min-width: 160px;
+  border-radius: 6px;
+  z-index: 10;
+  overflow: hidden;
+}
+
+.dropdown-menu a {
+  display: block;
+  padding: 10px 14px;
+  font-size: 16px;
+}
+
+.dropdown-menu a:hover {
+  background-color: #af8814;
+}
+
+summary:hover {
+  color: #FFC107;
+}
+
+.icones {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  margin-right: 30px;
+}
+
+.icones a {
+  display: flex;
+}
+
+.icones img {
+  filter: brightness(0) invert(1);
+  transition: 0.2s;
+}
+
+.icones a:hover img {
+  filter: brightness(0) invert(65%) sepia(100%) saturate(436%) brightness(96%) contrast(101%);
+}
+
+
+.conteudo-principal {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 55px 20px 60px;
+  font-family: 'Inter', sans-serif;
+  
+}
+
+
+.area-ajuda {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+  margin-bottom: 65px;
+  padding: 0 30px;
+}
+
+
+.lista-problemas {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding-left: 25px;
+}
+
+.item-problema {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  text-decoration: none;
+  color: #ffffff;
+  font-size: 0.95rem;
+  transition: color 0.2s, transform 0.2s;
+}
+
+.item-problema:hover {
+  color: #f5b800;
+  transform: translateX(4px);
+}
+
+
+.coluna-ilustracao {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.texto-erro {
+  font-family: 'Roboto Slab', Georgia, serif;
+  font-size: 1.05rem;
+  color: #ffffff;
+  margin-top: -30px;
+}
+
+.coluna-ilustracao img {
+  width: 200px;
+  max-width: 100%;
+  object-fit: contain;
+  border: 5px solid #131212;
+  border-radius: 12px;
+}
+
+
+.cartao-avaliacao {
+  background-color: #1f1f1f;
+  border: 1px solid #3a3a3a;
+  border-radius: 16px;
+  padding: 22px 35px;
+  margin-top: 80px;
+}
+
+.cabecalho-avaliacao {
+  border-bottom: 1px solid #4a4a4a;
+  padding-bottom: 9px;
+  margin-bottom: 18px;
+  display: inline-block;
+  padding-right: 40px;
+}
+
+
+.cabecalho-avaliacao h2 {
+  font-size: 1rem;
+  font-weight: 400;
+  color: #f0f0f0;
+}
+
+.formulario-avaliacao {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.grupo-notas {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  flex-wrap: wrap;
+}
+
+.rotulo-notas {
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: #ffffff;
+}
+
+.opcoes-notas {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.botao-nota input {
+  display: none;
+}
+
+.botao-nota span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 28px;
+  background-color: #0d0d0d;
+  border: 1px solid #444444;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  color: #ffffff;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.botao-nota span:hover {
+  border-color: #f5b800;
+}
+
+.botao-nota input:checked + span {
+  background-color: #f5b800;
+  color: #000000;
+  border-color: #f5b800;
+  font-weight: 600;
+}
+
+.botao-enviar {
+  background-color: #e5be3b;
+  color: #000000;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 38px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.15s;
+}
+
+.botao-enviar:hover {
+  background-color: #f5b800;
+  transform: translateY(-1px);
+}
+
+hr {
+  border: none;
+  border-top: 1px solid #444444;
+}
+
+@media (max-width: 768px) {
+  .area-ajuda,
+  .formulario-avaliacao {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
