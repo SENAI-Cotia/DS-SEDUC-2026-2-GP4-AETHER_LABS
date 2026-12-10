@@ -13,7 +13,7 @@ body {
 
 #inicio {
     font-size: 20px;
-    color: #FFC107;
+   
 }
 .navbar {
     position: sticky;
@@ -98,9 +98,11 @@ summary:hover , a:hover{
     filter: brightness(0) invert(65%) sepia(100%) saturate(436%) brightness(96%) contrast(101%);
     transition: 0.2s
 }
-#star-icone {
+
+.icones .star-icone {
     filter: brightness(0) invert(65%) sepia(100%) saturate(436%) brightness(96%) contrast(101%);
 }
+
 .container-favoritos {
     position: relative;
     display: flex;
@@ -157,9 +159,7 @@ summary:hover , a:hover{
 .btn-produtos:hover {
     background-color: #e0a800;
 }
-#sobre-nos {
-    color: #FFC107;
-}
+
 
 .img-titulo-erro {
     width: 180px;

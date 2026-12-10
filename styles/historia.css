@@ -5,7 +5,6 @@
 body{
      
     background-color: #121212;
-    overflow-x: hidden;
 }
 main {
      font-family: 'poopins', sans-serif;
@@ -107,7 +106,7 @@ summary:hover{
     display: flex;
     align-items: center;
     gap: 25px;
-    margin-right: 50px;
+    margin-right: 35px;
 }
 
 .icones a {
@@ -123,9 +122,11 @@ summary:hover{
     filter: brightness(0) invert(65%) sepia(100%) saturate(436%) brightness(96%) contrast(101%); /* #f5b800 */
     transition: 0.2s
 }
-#sobre-nos {
-     color: #FFC107;
+
+#sobre-nos{
+  color: #FFC107;
 }
+
 .historia a{
 
 display: block;
