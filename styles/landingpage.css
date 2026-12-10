@@ -112,7 +112,7 @@ summary:hover{
 /*textos da landin page*/
 p{
     font-family: "Inter", sans-serif;
-    font-size: 32px;
+    font-size: 38px;
     color: #f5b800;
     font-weight: bold;
 }
@@ -132,7 +132,7 @@ hr{
 h1{
     font-family: "Inter", sans-serif;
     
-    font-size: 67px;
+    font-size: 76px;
     color: #f5b800;
 }
 h1 span {
@@ -140,9 +140,9 @@ h1 span {
     font-size: 64px;
 }
 button{
-    margin-top: 10px;
+    margin-top: 20px;
     height: 46px;
-    width: 207px;
+    width: 230px;
     border-radius: 30px;
 
     font-size: 20px;
