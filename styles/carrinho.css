@@ -163,6 +163,7 @@ main .text-produto{
 }
 main .nome{
     font-size: 25px;
+    margin-bottom: 3px;
 }
 main .categoria{
     font-size: 15px;
