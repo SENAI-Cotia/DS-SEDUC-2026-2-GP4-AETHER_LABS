@@ -4,74 +4,106 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Favoritos</title>
-    <link rel="stylesheet" href="/styles/favoritos.css">
+    <link rel="stylesheet" href="../styles/favoritos.css">
     <link rel="shortcut icon" href="../imagens/logoSimples.png" type="image/png">
 </head>
 <body>
-    <div class="navbar">
+   <div class="navbar">
         <div class="navlinks">
-            <img src="/imagens/logoSimples.png" alt="" width="69px" height="77px">
-            <a href="home.html" id="inicio">Inicio</a>
+            <img src="../imagens/logoSimples.png" alt="" width="69px" height="77px">
+            <a href="landingpage.html" id="inicio">Inicio</a>
             
             <details name="menu-navbar">
-                <summary>Sobre nós</summary>
+                <summary id="sobre-nos">Sobre nós</summary>
                 <div class="dropdown-menu">
                     <a href="contatos.html">Contatos</a>
-                    <a href="sobre.html">História</a>
+                    <a href="sobre.html">Sobre Nós</a>
+                    <a href="historia.html">História</a>
                 </div>
             </details>
 
-            <details name="menu-navbar">
+            <details  name="menu-navbar">
                 <summary>Produtos</summary>
                 <div class="dropdown-menu">
                     <a href="produtos.html">Catalogo</a>
-                    <a href="aj e sp.html">Cuidados</a>
+                    <a href="cd-produtos.html">Cuidados</a>
                 </div>
             </details>
 
-            <details name="menu-navbar">
+            <details  name="menu-navbar">
                 <summary>Aquisições</summary>
                 <div class="dropdown-menu">
-                    <a href="pedidos.html">Pedidos</a>
+                    <a href="pedido.html">Pedidos</a>
+                    <a href="entregadopedido.html">Acompanhe Sua entrega</a>
                     <a href="pagamentos.html">Pagamentos</a>
                 </div>
             </details>
         </div>
 
+       
         <div class="icones">
             <a href="dados_pessoais.html" aria-label="Perfil">
-                <img class="perfil-icone" src="/icones/perfil-de-usuario (1).png" alt="Perfil" width="27px" height="27px">
+                <img class="perfil-icone" src="../icones/perfil-de-usuario (1).png" alt="Perfil" width="27px" height="27px">
             </a>
             <a href="favoritos.html" aria-label="Favoritos">
-                <img id="star-icone" src="/icones/favorito.png" alt="Favoritos" width="25px" height="25px">
+                <img class="star-icone" src="../icones/favorito.png" alt="Favoritos" width="25px" height="25px">
             </a>
             <a href="carrinho.html" aria-label="Carrinho">
-                <img class="carrinho-icone" src="/icones/vista-lateral-vazia-do-carrinho-de-compras.png" alt="Carrinho" width="25px" height="25px">
+                <img class="carrinho-icone" src="../icones/vista-lateral-vazia-do-carrinho-de-compras.png" alt="Carrinho" width="25px" height="25px">
             </a>
-            <a href="faq.html" aria-label="FAQ">
-                <img class="faq-icone" src="/icones/botao-circular-preenchido-de-faq.png" alt="FAQ" width="25px" height="25px">
+            <a href="aj-e-sp.html" aria-label="FAQ">
+                <img class="faq-icone" src="../icones/botao-circular-preenchido-de-faq.png" alt="FAQ" width="25px" height="25px">
             </a>
-        </div>
+</div>
     </div>
 
    <main class="container-favoritos">
-        <h1>Meus Favoritos</h1>
-        <p class="subtitulo">Aqui você encontra seus produtos favoritos salvos</p>
+  <h1>Meus Favoritos</h1>
+  <p class="subtitulo">Aqui você encontra seus produtos favoritos salvos</p>
 
-        <div class="vazio">
-            <span class="carinha">:c</span>
-            <p class="texto-vazio">Não há itens</p>
-        </div>
+  <div class="grade-cartoes">
 
-        <a href="produtos.html" class="btn-produtos">Ir para Produtos</a>
+    <!-- 1º card: esquerda -->
+    <div class="cartao">
+      <div class="linha-topo">
+        <span class="etiqueta">Mais Vendido Educacional</span>
+        <span class="estrela">☆</span>
+      </div>
 
-        <img src="../img/ponto.png" alt="" class="img-lateral esq-1">
-        <img src="../img/ponto.png" alt="" class="img-lateral esq-2">
-        <img src="../img/ponto.png" alt="" class="img-lateral esq-3">
-        <img src="../img/ponto.png" alt="" class="img-lateral esq-4">
+      <img src="../img/novera.webp" alt="Rigetti Novera">
 
-        <img src="../img/ponto.png" alt="" class="img-lateral dir-1">
-        <img src="../img/ponto.png" alt="" class="img-lateral dir-2">
-        <img src="../img/ponto.png" alt="" class="img-lateral dir-3">
-        <img src="../img/ponto.png" alt="" class="img-lateral dir-4">
-    </main>
+      <div class="linha-categoria">
+        <span>Hardware On-Premise</span>
+        <span class="qubits">9 Qubits</span>
+      </div>
+
+      <h3>Rigetti Novera™ QPU 9-Qubit</h3>
+      <p class="resumo">Unidade de processamento quântico supercondutora de 9 qubits em arquitetura Ankaa™.</p>
+
+      <div class="detalhes">
+        <p>Tecnologia: <strong>Supercondutores Transmon</strong></p>
+        <p>Operação: <strong class="azul">Criogenia (10mK)</strong></p>
+        <p>Prazo Estimado: <strong>Até 6 meses</strong></p>
+      </div>
+
+      <p class="preco">R$ 5.450.000,00</p>
+      
+    </div>
+
+  
+    <a href="produtos.html" class="cartao cartao-adicionar">
+      <span class="mais">+</span>
+      <span class="texto-adicionar">Adicionar produto</span>
+    </a>
+
+    
+    <a href="produtos.html" class="cartao cartao-adicionar">
+      <span class="mais">+</span>
+      <span class="texto-adicionar">Adicionar produto</span>
+    </a>
+
+  </div>
+</main>
+    
+        <body>
+        <html>

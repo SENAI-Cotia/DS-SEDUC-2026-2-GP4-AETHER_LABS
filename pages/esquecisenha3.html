@@ -3,28 +3,26 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Aether Labs</title>
-    <link rel="stylesheet" href="/styles/senha3.css">
+    <title>Esqueci a Senha - Aether Labs</title>
+    <link rel="stylesheet" href="../styles/senha-3.css">
+    <link rel="shortcut icon" href="../imagens/logoSimples.png" type="image/png">
+    
+
 </head>
 <body>
-    <div class="container">
-          <img src="/imagens/logoSimples.png" alt="logo">
+    <form class="container">
+       
+        <img src="../imagens/aether-labs_01_simbolo_4k (2).png" alt="Logo">
 
-           <h1>Redefinir senha</h1><br>
+        <h1>Redefinir senha</h1>
 
-         <br><br><br><br>
+        <label for="nova-senha"><p>Nova senha :</p></label>
+        <input type="password" id="nova-senha" name="novaSenha" required>
 
-           <form class ="formulario">
-            <label for="code-1">Nova senha</label><br>
-            <input type="password">
-        
-            <br>
-            <label for="code-1">Confirmar senha</label><br>
-            <input type="password">
+        <label for="confirmar-senha"><p>Confirmar senha :</p></label>
+        <input type="password" id="confirmar-senha" name="confirmarSenha" required>
 
-            <br><br>
-             <a href="esquecisenha4.html" class="botao">REDEFINIR SENHA</a>
-           </form>
-           </div>
+        <a href="esquecisenha4.html" class="botao">REDEFINIR SENHA</a>
+    </form>
 </body>
 </html>

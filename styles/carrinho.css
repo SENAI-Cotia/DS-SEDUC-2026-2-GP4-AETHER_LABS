@@ -5,15 +5,17 @@
 
 
 /* NavBar do dufi */
-*{
-    margin: 0;
-    padding: 0;
-}
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
 #inicio {
     font-size: 20px;
     color: #FFC107;
 }
 .navbar {
+    position: sticky;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
     min-width: 100vh;
     padding: 10px;
     background-color: rgb(0, 0, 0);
@@ -69,13 +71,28 @@ details {
 }
 summary:hover{
     color: #FFC107;
+
 }
 
 .icones {
     display: flex;
+    align-items: center;
     gap: 25px;
-    filter: invert(1);
     margin-right: 50px;
+}
+
+.icones a {
+    display: flex;
+}
+
+.icones img {
+    filter: brightness(0) invert(1); /* branco */
+  
+}
+
+.icones a:hover img {
+    filter: brightness(0) invert(65%) sepia(100%) saturate(436%) brightness(96%) contrast(101%); /* #f5b800 */
+    transition: 0.2s
 }
 /* NavBar do dufi */
 
@@ -108,6 +125,7 @@ main .content{
 }
 main section{
     flex: 1;
+    margin-left: 3%;
 }
 main table{
     width: 100%;
@@ -145,6 +163,7 @@ main .text-produto{
 }
 main .nome{
     font-size: 25px;
+    margin-bottom: 3px;
 }
 main .categoria{
     font-size: 15px;
@@ -167,31 +186,32 @@ main .content-button{
     text-align: center;
     justify-content: center;
 }
+main span{
+    margin: 3px 2px 0px 2px;
+}
 main .button-menos{
     background-color: rgba(255, 255, 255, 0);
     border-right: 2px solid black;
     border: none;
     width: 27px;
     height: 23px;
-}
-main span{
-    margin-top: 3px;
+    border-radius: 10px 0px 0px 10px;
+    transition: all 0.3s;
 }
 main .button-menos:hover{
-    background-color: rgb(59, 56, 56);
-    border-right: 5px solid rgb(158, 160, 161);
+    background-color: rgb(126, 124, 124);
     border-radius: 10px 0px 0px 10px;
 }
 main .button-mais{
     background-color: rgba(255, 255, 255, 0);
-    border-left: 2px solid black;
+    border-radius: 0px 10px 10px 0px;
     border: none;
     width: 27px;
     height: 23px;
+    transition: all 0.3s;
 }
 main .button-mais:hover{
-    background-color: rgb(59, 56, 56);
-    border-left: 5px solid rgb(158, 160, 161);
+    background-color: rgb(126, 124, 124);
     border-radius: 0px 10px 10px 0px;
 }
 main .button-remover{
@@ -200,10 +220,12 @@ main .button-remover{
     border: none;
     width: 25px;
     height: 25px; 
+    transition: all 0.3s;
 }
 main .button-remover:hover{
-    background-color: rgb(59, 56, 56);
+    background-color: rgb(126, 124, 124);
     border-radius: 50%;
+    color: black;
 }
 /* Para os botoes de subtrair adicionar e remover00 */
 
@@ -215,6 +237,7 @@ aside{
     min-width: 21vw;
     height: 400px;
     padding: 20px;
+    margin-top: 5.5%;
     margin-left: 50px;
 }
 aside h5{
@@ -222,6 +245,7 @@ aside h5{
 }
 aside h1{
     margin-left: 5px;
+    margin-bottom: 30%;
 }
 aside .container-resumo{
     margin: 15% 20px 10px 20px;
@@ -245,7 +269,8 @@ aside .coisa2 > h4{
     font-size: 15px;
 }
 aside h3{
-    margin-top: 10px;
+    margin-top: 14px;
+    margin-bottom: 3px;
     text-align: right;
     color: rgb(248, 235, 119);
     font-size: 20px;
@@ -262,4 +287,9 @@ aside .finalizar{
     width: 90%;
     height: 35px;
     margin: 10px 20px 0px 20px;
+}
+
+
+.escondido{
+    display: none;
 }

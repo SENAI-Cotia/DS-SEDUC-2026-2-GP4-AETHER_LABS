@@ -84,14 +84,15 @@ summary:hover{
 }
 
 .icones img {
-    filter: brightness(0) invert(1);
+    filter: brightness(0) invert(1); /* branco */
   
 }
 
 .icones a:hover img {
-    filter: brightness(0) invert(65%) sepia(100%) saturate(436%) brightness(96%) contrast(101%);
+    filter: brightness(0) invert(65%) sepia(100%) saturate(436%) brightness(96%) contrast(101%); /* #f5b800 */
     transition: 0.2s
 }
+
 
 
 .aether-content,
@@ -102,8 +103,8 @@ summary:hover{
 .aether-content {
   background-color: #0a0a0a;
   color: #ffffff;
-  font-family: Arial, Helvetica, sans-serif;
-  min-height: calc(100vh - 70px);
+  font-family: 'Poppins', sans-serif;
+  margin-top: 30px;
   padding: 60px 24px 80px;
   display: flex;
   justify-content: center;
@@ -143,6 +144,7 @@ summary:hover{
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: 32px;
+  
 }
 
 .aether-content .card {
@@ -154,6 +156,7 @@ summary:hover{
   flex-direction: column;
   justify-content: space-between;
   transition: border-color 0.25s ease, transform 0.25s ease;
+  margin-top: 30px;
 }
 
 .aether-content .card:hover {

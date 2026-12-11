@@ -38,7 +38,7 @@ main {
     gap: 24px;
     padding: 28px;
     border-radius: 20px;
-    background-color: #FFD84D;
+    background-color: #FFC107;
     color: #0A0A0A;
 }
 
@@ -87,14 +87,11 @@ main {
 }
 
 .content-links button:first-child {
-    background: #FFD84D;
-    border-color: #FFD84D;
+    background: #FFC107 ;
+   
     color: #0A0A0A;
 }
-#inicio {
-    font-size: 20px;
-    color: #FFC107;
-}
+
 .navbar {
     position: sticky;
     top: 0;
@@ -162,7 +159,7 @@ summary:hover{
     display: flex;
     align-items: center;
     gap: 25px;
-    margin-right: 50px;
+    margin-right: 30px;
 }
 
 .icones a {
@@ -177,4 +174,31 @@ summary:hover{
 .icones a:hover img {
     filter: brightness(0) invert(65%) sepia(100%) saturate(436%) brightness(96%) contrast(101%); /* #f5b800 */
     transition: 0.2s
+}
+.card-pedido{
+    display: flex;
+    background-color:#FFC107;
+    padding: 20px;
+    border-radius: 15px;
+    border: #FFC107 1px solid;
+    color: black;
+}
+.primeiraparte{
+    margin-left: 3%;
+}
+.primeiraparte button {
+    border: none;
+    padding: 9px;
+    border-radius: 12px;
+    background-color: #000000;
+    color: white;   
+    font-family: 'Poppins' , sans-serif;
+    font-weight: 300px;
+}
+.pc {
+    box-shadow: 3px 3px 3px 2px black;
+    border-radius: 20px;
+}
+#aqq{
+    color: #FFC107;
 }
