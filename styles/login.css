@@ -18,8 +18,8 @@ body{
 }
 .filho{
     border: 2px solid transparent;
-    width: 50%;
-    height: 95vh;
+    width: 40%;
+    height: 80vh;
     min-height: 650px;
     background-color: #202020;
     border-radius: 5px;
@@ -31,7 +31,7 @@ body{
 .neto{
     border: 0.5px solid #FFC107;
      width: 80%;
-    height: 85vh;
+    height: 70vh;
     min-height: 610px;
     border-radius: 8px;
    position: relative;
@@ -156,7 +156,7 @@ p{
     justify-content: space-between;
     align-items: center;
     width: 70%;
-    margin: 10px auto;
+    margin: 30px auto;
     margin-top: 25px;
     position: relative;
 }
@@ -183,8 +183,9 @@ p{
 .termos{
     font-family: 'poopins', sans-serif;
     text-align: center;
-    margin-top: 33px;
+    margin-top: 50px;
     font-size: 12px;
+    
 }
 .termos strong{
     color: #417BD5;
@@ -196,7 +197,7 @@ p{
     flex-direction: column;
     gap: 20px;
     align-items: center;
-    margin-top: 35px;
+    margin-top: 50px;
    justify-content: center;
     align-items: center;
     text-align: center;
