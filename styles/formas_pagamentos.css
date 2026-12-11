@@ -82,7 +82,7 @@ summary:hover{
     display: flex;
     align-items: center;
     gap: 25px;
-    margin-right: 5px;
+    margin-right: 10px;
 }
 
 .icones a {
