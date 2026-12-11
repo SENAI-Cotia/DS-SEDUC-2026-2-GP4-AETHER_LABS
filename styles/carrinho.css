@@ -105,7 +105,8 @@ summary:hover{
 /* Partes do Body */
 body{
     overflow-x: hidden;
-    overflow-y: auto;
+    overflow-y: hidden;
+    background-color: rgba(10, 10, 10, 0.973);
 }
 /* Partes do Body */
 
@@ -116,8 +117,9 @@ main{
 }
 main .titulo{
     text-align: center;
-    font-size: 75px;
-    margin-bottom: 80px;
+    font-size: 85px;
+    margin-bottom: 60px;
+    color: aliceblue;
 }
 
 
@@ -125,10 +127,12 @@ main .titulo{
 /* Para a tabela */
 main .content{
     display: flex;
+    margin-top: 50px;
 }
 main section{
     flex: 1;
     margin-left: 3%;
+    font-family: 'poopins', sans-serif;
 }
 main table{
     width: 100%;
@@ -141,8 +145,13 @@ main thead > tr{
     text-align: left;
     border-bottom: 3ps solid #FFC107;
 }
+main thead th{
+    font-size: 20px;
+    color: #ffffff;
+}
 main tbody{
     border-bottom: 2px solid rgb(0, 0, 0);
+    color: white;
 }
 main tbody > tr{
     text-align: center;
@@ -178,19 +187,25 @@ main tbody td:nth-child(1){
 main th{
     padding: 0px 0px 20px 40px;
 }
+main .preco-padrao{
+    font-size: 22px;
+}
+main .preco-total{
+    font-size: 22px;
+}
 /* Para a tabela */
 
 
 /* Para os botoes de subtrair adicionar e remover*/
 main .content-button{
-    background-color: rgba(148, 151, 153, 0.87);
+    background-color: rgb(23, 49, 66);
     border-radius: 50px;
     display: inline-flex;
     text-align: center;
     justify-content: center;
 }
 main span{
-    margin: 3px 2px 0px 2px;
+    margin: 3px 3px 0px 3px;
 }
 main .button-menos{
     background-color: rgba(255, 255, 255, 0);
@@ -202,8 +217,9 @@ main .button-menos{
     transition: all 0.3s;
 }
 main .button-menos:hover{
-    background-color: rgb(126, 124, 124);
+    background-color: rgba(34, 77, 105, 0.788);
     border-radius: 10px 0px 0px 10px;
+    cursor: pointer;
 }
 main .button-mais{
     background-color: rgba(255, 255, 255, 0);
@@ -214,11 +230,12 @@ main .button-mais{
     transition: all 0.3s;
 }
 main .button-mais:hover{
-    background-color: rgb(126, 124, 124);
+    background-color: rgba(34, 77, 105, 0.788);
     border-radius: 0px 10px 10px 0px;
+    cursor: pointer;
 }
 main .button-remover{
-    background-color: rgba(148, 151, 153, 0.87);
+    background-color: rgba(168, 171, 173, 0.877);
     border-radius: 50%;
     border: none;
     width: 25px;
@@ -226,7 +243,7 @@ main .button-remover{
     transition: all 0.3s;
 }
 main .button-remover:hover{
-    background-color: rgb(126, 124, 124);
+    background-color: rgb(112, 110, 110);
     border-radius: 50%;
     color: black;
 }
@@ -240,15 +257,18 @@ aside{
     min-width: 21vw;
     height: 400px;
     padding: 20px;
-    margin-top: 5.5%;
-    margin-left: 50px;
+    margin-top: 5%;
+    margin-left: 60px;
+    font-family: 'poopins', sans-serif;
 }
 aside h5{
     margin: 7px 0px 7px 15px;
+    font-size: 13px;
 }
 aside h1{
     margin-left: 5px;
     margin-bottom: 30%;
+    font-size: 29px;
 }
 aside .container-resumo{
     margin: 15% 20px 10px 20px;
