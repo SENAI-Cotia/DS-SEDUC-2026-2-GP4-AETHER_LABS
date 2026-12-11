@@ -1,0 +1,93 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #000000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh; /* Centraliza perfeitamente no meio da tela sem precisar de <br> */
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 20px;
+    background-color: #000000;
+    color: white;
+}
+
+img {
+   width: 130px;
+    height: 140px;
+    margin-bottom: 15px;
+}
+
+h1 {
+    color: aliceblue;
+    text-align: center;
+    margin-bottom: 15px;
+    font-size: 27px;
+}
+
+h2 {
+    color: #888888;
+    font-size: 1.1rem;
+    font-weight: normal;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+
+
+
+.sucesso {
+    display: inline-flex; /*junta duas coisas ao mesmo tempo o comportamento de linha por fora e o poder do Flexbox por dentro.*/
+    align-items: center;
+    gap: 8px; /* Espaço entre o check e a palavra */
+    background-color: rgba(40, 167, 69, 0.1); /* Fundo verde bem suave e transparente */
+    border: 1px solid rgba(40, 167, 69, 0.3); /* Bordinha verde topzinha */
+    padding: 6px 14px;
+    border-radius: 20px; /* Deixa as pontas bem arredondadas */
+    margin-bottom: 20px; /* Distância para o título abaixo */
+}
+
+.sucesso span {
+    font-size: 13px;
+    font-weight: 600;
+    font-family: "poppins", sans-serif;
+    color: #ffd043; /* Cor dourada suave para o texto (ou #28a745 se preferir verde) */
+}
+
+.icone-check {
+    color: #28a745 ; /* Cor verde do símbolo ✓ */
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.botao1 {
+    margin-top: 20px;
+    padding: 25px 50px;
+    background-color: #FFC107;
+    color: black;
+    border: none;
+    border-radius: 7px;
+    font-size: 16px;
+    cursor: pointer;
+    text-decoration: none;
+    font-weight: 700 !important;
+    width: 40vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.botao1:hover{
+    background-color: #ffc1078c;
+}

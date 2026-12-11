@@ -7,10 +7,11 @@
 }
 
 body {
-  background-color: #09090b;
+  background-color: #000000;
   color: #ffffff;
 }
 
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
 
 .navbar {
     position: sticky;
@@ -97,123 +98,139 @@ summary:hover{
 }
 
 .icones .faq-icone{
-  filter: brightness(0) invert(65%) sepia(100%) saturate(436%) brightness(96%) contrast(101%);
+    filter: brightness(0) invert(65%) sepia(100%) saturate(436%) brightness(96%) contrast(101%);
 }
 
+/* Conteúdo Principal */
 .conteudo-principal {
   max-width: 1120px;
   margin: 0 auto;
   padding: 55px 20px 60px;
-  font-family: 'Inter', sans-serif;
-  
+    font-family: "Poppins", sans-serif;
 }
-
 
 .area-ajuda {
   display: flex;
-  justify-content: space-between;
   align-items: center;
+  justify-content: space-between;
   gap: 40px;
-  margin-bottom: 65px;
-  padding: 0 30px;
+  margin-bottom: 45px;
 }
-
 
 .lista-problemas {
   display: flex;
   flex-direction: column;
   gap: 18px;
-  padding-left: 25px;
+  padding-left: 10px;
 }
 
 .item-problema {
   display: flex;
   align-items: center;
-  gap: 16px;
+  gap: 12px;
   text-decoration: none;
-  color: #ffffff;
-  font-size: 0.95rem;
+  color: #e4e4e7;
+  font-size: 1.05rem;
+    font-family: "Poppins", sans-serif;
   transition: color 0.2s, transform 0.2s;
 }
 
-.item-problema:hover {
-  color: #f5b800;
-  transform: translateX(4px);
+.item-problema::before {
+  content: "›";
+  color: #5ca4ea;
+  font-size: 1.4rem;
+  font-weight: bold;
+  line-height: 1;
 }
 
+.item-problema:hover {
+  color: #FFC107;
+  transform: translateX(6px);
+}
 
+/* Coluna da Ilustração e Texto 404 */
 .coluna-ilustracao {
   display: flex;
+  flex-direction: column;
   align-items: center;
-  gap: 15px;
+  gap: 16px;
 }
 
 .texto-erro {
-  font-family: 'Roboto Slab', Georgia, serif;
-  font-size: 1.05rem;
-  color: #ffffff;
-  margin-top: -30px;
+  font-family: "Poppins", sans-serif;
+  font-size: 1.4rem;
+  font-weight: 500;
+  color: #5ca4ea;
+  letter-spacing: 0.5px;
 }
 
 .coluna-ilustracao img {
-  width: 200px;
+  width: 280px;
   max-width: 100%;
+  height: auto;
   object-fit: contain;
-  border-radius: 12px;
+  border-radius: 14px;
+  padding: 10px;
 }
 
+hr {
+  border: none;
+  border-top: 1px solid #27272a;
+  margin: 35px 0;
+}
 
+/* Seção de Avaliação */
 .cartao-avaliacao {
-  background-color: #1f1f1f;
-  border: 1px solid #3a3a3a;
-  border-radius: 16px;
-  padding: 22px 35px;
-  margin-top: 80px;
+  background-color: #121215;
+  border: 1px solid #27272a;
+  border-radius: 12px;
+  padding: 28px 32px;
 }
 
 .cabecalho-avaliacao {
-  border-bottom: 1px solid #4a4a4a;
-  padding-bottom: 9px;
-  margin-bottom: 18px;
-  display: inline-block;
-  padding-right: 40px;
+  margin-bottom: 20px;
 }
 
-
 .cabecalho-avaliacao h2 {
-  font-size: 1rem;
-  font-weight: 400;
-  color: #f0f0f0;
+  font-family: 'Poppins', sans-serif;
+  font-size: 1.15rem;
+  font-weight: 500;
+  color: #ffffff;
 }
 
 .formulario-avaliacao {
   display: flex;
-  justify-content: space-between;
   align-items: center;
-  gap: 20px;
+  justify-content: space-between;
+  gap: 24px;
+  flex-wrap: wrap;
 }
 
 .grupo-notas {
   display: flex;
   align-items: center;
-  gap: 22px;
+  gap: 16px;
   flex-wrap: wrap;
 }
 
 .rotulo-notas {
   font-size: 0.95rem;
-  font-weight: 500;
-  color: #ffffff;
+  color: #a1a1aa;
 }
 
 .opcoes-notas {
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: 8px;
   flex-wrap: wrap;
 }
 
-.botao-nota input {
+/* Botões de rádio de 0 a 10 estilizados como caixinhas */
+.botao-nota {
+  cursor: pointer;
+}
+
+.botao-nota input[type="radio"] {
   display: none;
 }
 
@@ -221,52 +238,61 @@ summary:hover{
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 30px;
-  height: 28px;
-  background-color: #0d0d0d;
-  border: 1px solid #444444;
-  border-radius: 6px;
-  font-size: 0.85rem;
-  color: #ffffff;
-  cursor: pointer;
-  transition: all 0.2s;
-}
-
-.botao-nota span:hover {
-  border-color: #f5b800;
-}
-
-.botao-nota input:checked + span {
-  background-color: #f5b800;
-  color: #000000;
-  border-color: #f5b800;
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  background-color: #1e1e24;
+  border: 1px solid #3f3f46;
+  color: #e4e4e7;
+  font-size: 0.9rem;
   font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.botao-nota:hover span {
+  border-color: #FFC107;
+  color: #FFC107;
+}
+
+.botao-nota input[type="radio"]:checked + span {
+  background-color: #FFC107;
+  border-color: #FFC107;
+  color: #09090b;
+  transform: scale(1.06);
 }
 
 .botao-enviar {
-  background-color: #e5be3b;
-  color: #000000;
+  background-color: #FFC107;
+  color: #09090b;
   border: none;
-  border-radius: 6px;
-  padding: 10px 38px;
-  font-size: 0.9rem;
+  border-radius: 8px;
+  padding: 11px 28px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 0.95rem;
   font-weight: 600;
   cursor: pointer;
-  transition: background-color 0.2s, transform 0.15s;
+  transition: background-color 0.2s, transform 0.2s;
 }
 
 .botao-enviar:hover {
-  background-color: #f5b800;
-  transform: translateY(-1px);
-}
-
-hr {
-  border: none;
-  border-top: 1px solid #444444;
+  background-color: #e5ac00;
+  transform: translateY(-2px);
 }
 
 @media (max-width: 768px) {
-  .area-ajuda,
+  .navbar {
+    padding: 12px 20px;
+  }
+
+  .area-ajuda {
+    flex-direction: column-reverse;
+    align-items: flex-start;
+  }
+
+  .coluna-ilustracao {
+    align-self: center;
+  }
+
   .formulario-avaliacao {
     flex-direction: column;
     align-items: flex-start;
