@@ -127,11 +127,12 @@ main .titulo{
 /* Para a tabela */
 main .content{
     display: flex;
+    margin-top: 50px;
 }
 main section{
     flex: 1;
     margin-left: 3%;
-    font-family: 'Popins' sans-serif;
+    font-family: 'poopins', sans-serif;
 }
 main table{
     width: 100%;
@@ -258,15 +259,16 @@ aside{
     padding: 20px;
     margin-top: 5%;
     margin-left: 60px;
+    font-family: 'poopins', sans-serif;
 }
 aside h5{
     margin: 7px 0px 7px 15px;
-    font-size: 15px;
+    font-size: 13px;
 }
 aside h1{
     margin-left: 5px;
     margin-bottom: 30%;
-    font-size: 32.5px;
+    font-size: 29px;
 }
 aside .container-resumo{
     margin: 15% 20px 10px 20px;
