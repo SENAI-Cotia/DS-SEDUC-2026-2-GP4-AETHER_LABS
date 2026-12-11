@@ -1,4 +1,4 @@
- @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+ 
 
 * {
     margin: 0;
@@ -8,11 +8,13 @@ body{
     background-color: #000;
     overflow: hidden;
     font-family: "Poppins", sans-serif; 
+    color: white;
 }
 img{
-    width: 200px;
-    height: 200px;
-
+    width: 130px;
+    height: 140px;
+    margin: 0 auto ;
+    margin-bottom: 15px;
    
 }
 .container{
@@ -32,13 +34,14 @@ img{
 }
 
 h1{
-    color: aliceblue;
-    text-align: center;
-    margin-top: 10px;
+    font-size: 27px;
+    margin-bottom: 50px;
 }
 
 h2{
-    color: aliceblue;
+    color: #888888;
+    font-size: 1.1rem;
+    font-weight: normal;
     text-align: center;
     margin-bottom: 10px;
 }
@@ -48,38 +51,62 @@ h2{
 .inputs {
       display: flex;
       gap: 0.5rem;
-      margin-bottom: 70px;
+      margin-bottom: 50px;
     }
     .otp-input:focus {
       border-color: #fbc02d;
       box-shadow: 0 0 0 2px rgba(251, 192, 45, 0.25);
     }
     .otp-input {
-      width: 2.6rem;
+      width: 4.3rem;
       height: 3.1rem;
       background-color: #181818;
       border: 1px solid #8a6d1b; /* Borda amarela/dourada subtil */
       border-radius: 6px;
       color: #ffffff;
-      font-size: 1.1rem;
+      font-size: 2rem;
       text-align: center;
       outline: none;
       transition: border-color 0.2s, box-shadow 0.2s;
     }
-    .container a{
-   background-color: #FFC107 ;
-    padding: 25px 140px;
-    color: white;
-    text-decoration: none;
-     border-radius: 7px;
-     text-align: center;
-     margin-top: 20px;
-     
-}
+    
+
 label{
-      color: #555555;
+    display: block;            /* Faz o margin-bottom funcionar! */
+    width: 280px;              /* Mesma largura total dos 6 inputs juntos para alinhar à esquerda */
+    text-align: left;
+    color: #888888;
+    font-size: 17px;
+    margin-bottom: 10px;
+      
 }
 
 .codigo{
     margin-top: 10px;
+}
+.h2{
+    font-size: 20px;
+    color: white;
+    margin-bottom: 30px;
+}
+.botao {
+     margin-top: 20px;
+    padding: 25px 50px;
+    background-color: #FFC107;
+    color: black;
+    border: none;
+    border-radius: 7px;
+    font-size: 16px;
+    cursor: pointer;
+    text-decoration: none;
+    font-weight: 600 !important;
+    width: 30vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto ;
+}
+
+.botao:hover{
+    background-color: #ffc1078c;
 }

@@ -1,4 +1,4 @@
- @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+ 
 
 
 * {
@@ -9,32 +9,36 @@ body{
     background-color: black;
     font-family: "Poppins", sans-serif; 
     overflow: hidden;
+    color: white;
 }
 h1{
-    color: aliceblue;
-    text-align: center;
-     margin-bottom: 50px;
+   font-size: 27px;
+    margin-bottom: 15px;
 }
 h2{
-    color: aliceblue;
+    color: #888888d2;
     text-align: center;
-    margin-bottom: 10px;
+    margin-bottom: 30px;
+    font-size: 20px;
+    font-weight: 400;
+
 }
 
 img{
-       width: 200px;
-    height: 200px;
-
-   
+    width: 130px;
+    height: 140px;
+    margin: 0 auto;
+    margin-bottom: 15px;
 }
 
 .e-mail{
-margin: 400px;  
+    margin: 400px;  
     justify-content: space-around;
      margin-right:180px;
     
 }
 form{
+    
     color: aliceblue;
    text-align: center;
    
@@ -43,28 +47,27 @@ form{
 label{
 
       color: #888888; /* Cinzento médio para o título "E-mail" */
-      font-size: 0.95rem;
       margin-bottom: 0.6rem;
        margin-bottom: 50px;
-       font-size: 30px;
+
     
 }
 input::placeholder {
   color: #777777;
 }
 input{
-    background: transparent; /* Remove o fundo branco padrão */
-      border: none; /* Remove todas as bordas */
-      border-bottom: 1px solid #555555; /* Mantém apenas a linha inferior */
-      font-size: 30px;
+  
+    width: 40vh;                 
+    background-color: #121212;     /* Fundo bem escuro igual da foto */
+    border: 1px solid #333333;     /* Borda completa nos 4 lados */
+    border-radius: 8px;            /* Arredondamento dos cantos */
+    padding: 14px 16px;            /* Espaço interno para o texto não colar na borda */
+    font-size: 16px;
     color: #ffffff;
-     margin-bottom: 50px;
-    }
-
-    input:focus {
-      border-bottom-color: #ffffff;
-    }
-
+    outline: none;                 /* Remove a borda azul/branca padrão do navegador */
+    margin-bottom:5px;
+    transition: border-color 0.2s;
+}
 .container{
   display: flex;
   justify-content: center;
@@ -81,12 +84,25 @@ input{
   height: 100vh;
 
 }
-.container a{
-   background-color: #FFC107 ;
+
+.botao {
+     margin-top: 20px;
     padding: 25px 50px;
-    color: white;
+    background-color: #FFC107;
+    color: black;
+    border: none;
+    border-radius: 7px;
+    font-size: 16px;
+    cursor: pointer;
     text-decoration: none;
-     border-radius: 7px;
+    font-weight: 600 !important;
+    width: 30vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
+.botao:hover{
+    background-color: #ffc1078c;
+}
 
